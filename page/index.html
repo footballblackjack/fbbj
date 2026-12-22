@@ -3,6 +3,7 @@
 <meta name="robots" content="noindex">
 <title>FOOTBALL BLACKJACK</title>
 <meta name="claude:search" content="A leaderboard for a football prediction game where each entrant picks four Premier League players and tries to end the season on exactly 21 goals. Shows each entrant's players, goals, total and whether they are on 21, still in or bust, with every player's goals listed, as bars against a 21-goal line on claret and sky blue. Three tabs show your own team, the leaderboard and goals by player.">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Blackjack"><meta name="theme-color" content="#6d1233">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--top:#6d1233;--bg:light-dark(#fff,#1d0711);--ink:light-dark(#2a0a16,#fdeef3);--soft:light-dark(#6b4a56,#d0aebb);--line:light-dark(#e6d5db,#4a2231);--track:light-dark(#f3e9ed,#34121f);--sky:#8ed1f7;--gold:#ffd23f}
@@ -42,7 +43,7 @@ select,button{font:inherit;height:44px;border:2px solid var(--soft);border-radiu
 #v-my-team{padding-bottom:28px}#mine h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-size:44px;overflow-wrap:anywhere}#mine .sum{font-size:20px;margin:0 0 16px}
 #mine .bar{height:44px;margin:14px 0 20px}#mine table{width:100%;border-collapse:collapse;font-size:18px}#mine td{border-top:1px solid var(--line);padding:12px 0}#mine td:last-child{text-align:right;font:800 28px/1 "Barlow Condensed",sans-serif}#mine td small{display:block;font-size:14px;color:var(--soft)}#mine button{margin-top:20px}
 #sort{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}#sort button{padding:0 12px}#sort [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line);margin-top:8px}footer p{max-width:65ch;margin:0 0 8px}
+footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line);margin-top:8px}footer p{max-width:65ch;margin:0 0 8px}#app{margin:0 0 20px}summary{font-weight:600;color:var(--ink);cursor:pointer;padding:10px 0}@media(display-mode:standalone){#app{display:none}}
 </style></head><body>
 <header><h1><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Football Blackjack" viewBox="0 0 424.01 113.26">
 <defs>
@@ -100,7 +101,7 @@ footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line
 <section id="v-leaderboard" hidden><div class="tools"><input id="q" type="search" placeholder="Find an entrant or player" aria-label="Find an entrant or player"><span id="date"></span></div>
 <ol id="board"><li>Loading the board…</li></ol></section>
 <section id="v-goals-by-player" hidden><h3>Goals by player</h3><div id="sort" role="group" aria-label="Sort players by"><button data-s="goals">Most goals</button><button data-s="picked">Most selected</button><button data-s="name">A to Z</button></div><ul id="players"></ul></section></main>
-<footer><p>The upright line on each bar marks 21. League goals only, and own goals don’t count.</p><p>“Can’t land on 21” means the players who haven’t scored yet would take the total past 21.</p></footer>
+<footer><details id="app"><summary>Get this as an app on your phone</summary><p><b>iPhone:</b> open this page in Safari, tap the Share button, then Add to Home Screen. If you can’t see Share, tap the three dots first.</p><p><b>Android:</b> open this page in Chrome, tap the three dots at the top right, then Add to Home screen or Install app.</p></details><p>The upright line on each bar marks 21. League goals only, and own goals don’t count.</p><p>“Can’t land on 21” means the players who haven’t scored yet would take the total past 21.</p></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const day=s=>new Date(s.slice(0,10)+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'});
