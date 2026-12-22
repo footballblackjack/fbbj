@@ -41,6 +41,7 @@ nav a[aria-current]{border-color:var(--sky);color:var(--sky)}nav a:focus-visible
 select,button{font:inherit;height:44px;border:2px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 14px}select{width:min(100%,320px)}button{font-weight:600;cursor:pointer}
 #v-my-team{padding-bottom:28px}#mine h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-size:44px;overflow-wrap:anywhere}#mine .sum{font-size:20px;margin:0 0 16px}
 #mine .bar{height:44px;margin:14px 0 20px}#mine table{width:100%;border-collapse:collapse;font-size:18px}#mine td{border-top:1px solid var(--line);padding:12px 0}#mine td:last-child{text-align:right;font:800 28px/1 "Barlow Condensed",sans-serif}#mine td small{display:block;font-size:14px;color:var(--soft)}#mine button{margin-top:20px}
+#sort{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}#sort button{padding:0 12px}#sort [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line);margin-top:8px}footer p{max-width:65ch;margin:0 0 8px}
 </style></head><body>
 <header><h1><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Football Blackjack" viewBox="0 0 424.01 113.26">
@@ -98,7 +99,7 @@ footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line
 <main><section id="v-my-team"><div id="pick"><h3>Find your team</h3><p>Choose your name and this device will remember it.</p><select id="me" aria-label="Your name"><option value="">Choose your name</option></select></div><div id="mine"></div></section>
 <section id="v-leaderboard" hidden><div class="tools"><input id="q" type="search" placeholder="Find an entrant or player" aria-label="Find an entrant or player"><span id="date"></span></div>
 <ol id="board"><li>Loading the board…</li></ol></section>
-<section id="v-goals-by-player" hidden><h3>Goals by player</h3><ul id="players"></ul></section></main>
+<section id="v-goals-by-player" hidden><h3>Goals by player</h3><div id="sort" role="group" aria-label="Sort players by"><button data-s="goals">Most goals</button><button data-s="picked">Most selected</button><button data-s="name">A to Z</button></div><ul id="players"></ul></section></main>
 <footer><p>The upright line on each bar marks 21. League goals only, and own goals don’t count.</p><p>“Can’t land on 21” means the players who haven’t scored yet would take the total past 21.</p></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
@@ -129,12 +130,18 @@ function draw(){
 <div class="body">${bar(e)}
 <div class="ps">${e.players.map(p=>p.goals?`<span>${esc(p.name)} <b>${+p.goals}</b></span>`:`<span class="no">${esc(p.name)} yet to score</span>`).join('')}</div></div></li>`}).join('')||'<li>No entrant or player matches that.</li>';
 }
+const az=(a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'});
+const sorts={goals:(a,b)=>b.goals-a.goals||b.picked-a.picked||az(a,b),picked:(a,b)=>b.picked-a.picked||b.goals-a.goals||az(a,b),name:az};
+let by='goals';
+function players(){$('players').innerHTML=[...D.players].sort(sorts[by]).map(p=>`<li><span>${esc(p.name)}</span><small>${+p.picked} ${p.picked===1?'pick':'picks'}</small><b>${+p.goals}</b></li>`).join('');
+  document.querySelectorAll('#sort button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===by));}
+$('sort').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b&&D){by=b.dataset.s;players()}});
 $('q').addEventListener('input',()=>D&&draw());
 fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{D=d;
   const n=s=>D.entries.filter(e=>e.status===s).length;
   $('counts').innerHTML=[['won','on 21'],['in','still in'],['stuck','can’t land on 21'],['bust','bust']].filter(([s])=>s!=='stuck'||n(s)).map(([s,l])=>`<li><b>${n(s)}</b>${l}</li>`).join('');
   $('date').textContent='Updated '+day(D.updated)+', '+D.updated.slice(11);draw();
   $('me').insertAdjacentHTML('beforeend',D.entries.map(e=>e.name).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join(''));mine();
-  $('players').innerHTML=D.players.map(p=>`<li><span>${esc(p.name)}</span><small>${+p.picked} ${p.picked===1?'pick':'picks'}</small><b>${+p.goals}</b></li>`).join('');
+  players();
 }).catch(()=>{$('pick').innerHTML='<h3>The scores didn’t load</h3><p>Refresh the page to try again.</p>';$('board').innerHTML='<li>The board didn’t load. Refresh the page to try again.</li>'});
 }</script></body></html>
