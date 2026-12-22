@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FOOTBALL BLACKJACK</title>
+<meta name="claude:search" content="A leaderboard for a football prediction game where each entrant picks four Premier League players and tries to end the season on exactly 21 goals. Shows each entrant's players, goals, total and whether they are on 21, still in or bust, with every player's goals listed, as bars against a 21-goal line on claret and sky blue. Three tabs show your own team, the leaderboard and goals by player.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--top:#6d1233;--bg:light-dark(#fff,#1d0711);--ink:light-dark(#2a0a16,#fdeef3);--soft:light-dark(#6b4a56,#d0aebb);--line:light-dark(#e6d5db,#4a2231);--track:light-dark(#f3e9ed,#34121f);--sky:#8ed1f7;--gold:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+header,main,footer{padding-inline:max(16px,calc(50vw - 520px))}
+header{background:var(--top);color:#fff;padding-block:28px 24px}
+h1{font:800 clamp(44px,9vw,64px)/1 "Barlow Condensed",Impact,sans-serif;margin:0 0 16px}
+h1 svg{display:block;width:min(100%,380px);height:auto}
+header p{margin:0;max-width:60ch}
+.counts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:20px 0 0;padding:0;list-style:none}
+.counts b{font:800 34px/1 "Barlow Condensed",sans-serif;color:var(--sky);margin-right:6px}
+.tools{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:20px 8px}
+input{font:inherit;height:44px;width:min(100%,320px);padding:0 14px;border:2px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+#date{color:var(--soft)}
+ol{list-style:none;margin:0;padding:0}
+li.e{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 12px;padding-block:18px;border-top:1px solid var(--line);align-items:baseline}
+.rank,.total{font:800 32px/1 "Barlow Condensed",sans-serif}.rank{color:var(--soft)}
+h2{font-size:20px;line-height:1.2;margin:0;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--soft);margin-left:8px}
+.won .tag{background:var(--gold);color:#2a0a16;padding:2px 8px;border-radius:4px}
+.body{grid-column:2/-1}
+.bar{position:relative;display:flex;height:26px;background:var(--track);margin:6px 0 8px}
+.bar i{height:100%;border-right:2px solid var(--bg)}
+.bar i:nth-child(1){background:#a3214f}.bar i:nth-child(2){background:#cf5f86}.bar i:nth-child(3){background:#3f9fd3}.bar i:nth-child(4){background:var(--sky)}
+.bar::after{content:"";position:absolute;left:var(--l,75%);top:-5px;bottom:-5px;width:3px;background:var(--ink)}
+.bust .bar i{filter:grayscale(1)}.bust h2,.bust .total{text-decoration:line-through;text-decoration-thickness:2px}
+.ps{display:flex;flex-wrap:wrap;gap:2px 18px}.ps b{font-weight:600}.ps .no{color:var(--soft);font-style:italic}
+h3{font:800 34px/1 "Barlow Condensed",sans-serif;margin:36px 0 12px}
+#players{list-style:none;margin:0;padding:0;columns:260px;column-gap:36px}#players li{display:flex;gap:10px;align-items:baseline;border-top:1px solid var(--line);padding:7px 0;break-inside:avoid}#players span{flex:1}#players small{font-size:14px;color:var(--soft)}#players b{width:2ch;text-align:right}
+nav{background:var(--top);display:flex;gap:4px;padding-inline:max(16px,calc(50vw - 520px));position:sticky;top:0;z-index:2;overflow-x:auto}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;padding:12px 14px;border-bottom:4px solid transparent}nav a:first-child{margin-left:-14px}
+nav a[aria-current]{border-color:var(--sky);color:var(--sky)}nav a:focus-visible{outline-offset:-4px}
+select,button{font:inherit;height:44px;border:2px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 14px}select{width:min(100%,320px)}button{font-weight:600;cursor:pointer}
+#v-my-team{padding-bottom:28px}#mine h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-size:44px;overflow-wrap:anywhere}#mine .sum{font-size:20px;margin:0 0 16px}
+#mine .bar{height:44px;margin:14px 0 20px}#mine table{width:100%;border-collapse:collapse;font-size:18px}#mine td{border-top:1px solid var(--line);padding:12px 0}#mine td:last-child{text-align:right;font:800 28px/1 "Barlow Condensed",sans-serif}#mine td small{display:block;font-size:14px;color:var(--soft)}#mine button{margin-top:20px}
+footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line);margin-top:8px}footer p{max-width:65ch;margin:0 0 8px}
+</style></head><body>
+<header><h1><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Football Blackjack" viewBox="0 0 424.01 113.26">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0.882812 1 L 35 1 L 35 53 L 0.882812 53 Z M 0.882812 1 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 0.882812 60 L 41 60 L 41 112 L 0.882812 112 Z M 0.882812 60 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 134 59 L 182 59 L 182 112.523438 L 134 112.523438 Z M 134 59 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 232 60 L 266 60 L 266 112.523438 L 232 112.523438 Z M 232 60 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 323 59 L 370 59 L 370 112.523438 L 323 112.523438 Z M 323 59 "/>
+</clipPath>
+<clipPath id="clip-5">
+<path clip-rule="nonzero" d="M 375 60 L 422.140625 60 L 422.140625 112 L 375 112 Z M 375 60 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 12.972656 11.804688 L 12.972656 22.25 L 32.574219 22.25 L 32.574219 32.335938 L 12.972656 32.335938 L 12.972656 52.011719 L 0.882812 52.011719 L 0.882812 1.359375 L 34.222656 1.359375 L 34.222656 11.804688 L 12.972656 11.804688 "/>
+</g>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 67.269531 11.019531 C 58.683594 11.019531 52.816406 17.601562 52.816406 26.472656 C 52.816406 35.628906 58.753906 42.210938 67.269531 42.210938 C 75.78125 42.210938 81.789062 35.628906 81.789062 26.472656 C 81.789062 17.601562 75.851562 11.019531 67.269531 11.019531 Z M 67.269531 53.371094 C 51.457031 53.371094 39.726562 42.496094 39.726562 26.472656 C 39.726562 10.230469 51.457031 0.00390625 67.269531 0.00390625 C 83.148438 0.00390625 94.882812 10.230469 94.882812 26.472656 C 94.882812 42.496094 83.148438 53.371094 67.269531 53.371094 "/>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 128.140625 11.019531 C 119.558594 11.019531 113.691406 17.601562 113.691406 26.472656 C 113.691406 35.628906 119.628906 42.210938 128.140625 42.210938 C 136.65625 42.210938 142.664062 35.628906 142.664062 26.472656 C 142.664062 17.601562 136.726562 11.019531 128.140625 11.019531 Z M 128.140625 53.371094 C 112.332031 53.371094 100.601562 42.496094 100.601562 26.472656 C 100.601562 10.230469 112.332031 0.00390625 128.140625 0.00390625 C 144.023438 0.00390625 155.757812 10.230469 155.757812 26.472656 C 155.757812 42.496094 144.023438 53.371094 128.140625 53.371094 "/>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 183.363281 11.804688 L 183.363281 52.011719 L 171.132812 52.011719 L 171.132812 11.804688 L 156.824219 11.804688 L 156.824219 1.359375 L 197.671875 1.359375 L 197.671875 11.804688 L 183.363281 11.804688 "/>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 221.851562 30.550781 L 215.054688 30.550781 L 215.054688 42.136719 L 221.921875 42.136719 C 225.785156 42.136719 230.503906 41.066406 230.503906 36.128906 C 230.503906 31.90625 227.070312 30.550781 221.851562 30.550781 Z M 221.0625 11.089844 L 215.054688 11.089844 L 215.054688 21.535156 L 221.632812 21.535156 C 226.210938 21.535156 228.859375 19.605469 228.859375 16.027344 C 228.859375 12.59375 226.210938 11.089844 221.0625 11.089844 Z M 223.421875 52.011719 L 203.25 52.011719 L 203.25 1.359375 L 223.421875 1.359375 C 231.292969 1.359375 240.664062 4.152344 240.664062 14.382812 C 240.664062 19.960938 237.300781 23.679688 232.363281 25.328125 L 232.363281 25.46875 C 238.160156 26.472656 242.738281 30.621094 242.738281 37.273438 C 242.738281 48.289062 233.082031 52.011719 223.421875 52.011719 "/>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 271.566406 14.882812 L 265.125 32.265625 L 277.859375 32.265625 Z M 285.15625 52.011719 L 281.222656 42.066406 L 261.621094 42.066406 L 257.898438 52.011719 L 244.59375 52.011719 L 265.839844 1.359375 L 277.714844 1.359375 L 298.75 52.011719 L 285.15625 52.011719 "/>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 302.964844 52.011719 L 302.964844 1.359375 L 315.269531 1.359375 L 315.269531 41.351562 L 334.871094 41.351562 L 334.871094 52.011719 L 302.964844 52.011719 "/>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 340.589844 52.011719 L 340.589844 1.359375 L 352.894531 1.359375 L 352.894531 41.351562 L 372.496094 41.351562 L 372.496094 52.011719 L 340.589844 52.011719 "/>
+<g clip-path="url(#clip-1)">
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 19.484375 89.703125 L 12.6875 89.703125 L 12.6875 101.292969 L 19.554688 101.292969 C 23.417969 101.292969 28.140625 100.21875 28.140625 95.285156 C 28.140625 91.0625 24.707031 89.703125 19.484375 89.703125 Z M 18.699219 70.246094 L 12.6875 70.246094 L 12.6875 80.691406 L 19.269531 80.691406 C 23.847656 80.691406 26.496094 78.757812 26.496094 75.183594 C 26.496094 71.746094 23.847656 70.246094 18.699219 70.246094 Z M 21.058594 111.164062 L 0.882812 111.164062 L 0.882812 60.515625 L 21.058594 60.515625 C 28.929688 60.515625 38.300781 63.304688 38.300781 73.535156 C 38.300781 79.117188 34.9375 82.835938 30 84.480469 L 30 84.625 C 35.796875 85.625 40.375 89.777344 40.375 96.429688 C 40.375 107.445312 30.714844 111.164062 21.058594 111.164062 "/>
+</g>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 48.453125 111.164062 L 48.453125 60.515625 L 60.757812 60.515625 L 60.757812 100.507812 L 80.359375 100.507812 L 80.359375 111.164062 L 48.453125 111.164062 "/>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 106.824219 74.039062 L 100.386719 91.421875 L 113.121094 91.421875 Z M 120.417969 111.164062 L 116.480469 101.222656 L 96.878906 101.222656 L 93.160156 111.164062 L 79.855469 111.164062 L 101.101562 60.515625 L 112.976562 60.515625 L 134.007812 111.164062 L 120.417969 111.164062 "/>
+<g clip-path="url(#clip-2)">
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 161.832031 112.523438 C 146.238281 112.523438 134.578125 101.652344 134.578125 85.769531 C 134.578125 69.53125 146.59375 59.15625 162.046875 59.15625 C 169.128906 59.15625 176.785156 61.734375 181.003906 66.597656 L 172.707031 74.894531 C 170.417969 71.746094 166.339844 70.246094 162.476562 70.246094 C 153.964844 70.246094 147.882812 76.828125 147.882812 85.769531 C 147.882812 94.996094 153.820312 101.292969 162.261719 101.292969 C 167.054688 101.292969 170.847656 99.148438 172.992188 96.144531 L 181.507812 104.15625 C 177.070312 109.304688 170.347656 112.523438 161.832031 112.523438 "/>
+</g>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 217.699219 111.164062 L 198.886719 87.84375 L 198.742188 87.84375 L 198.742188 111.164062 L 186.722656 111.164062 L 186.722656 60.515625 L 198.742188 60.515625 L 198.742188 81.121094 L 198.957031 81.121094 L 217.058594 60.515625 L 232.367188 60.515625 L 210.546875 83.839844 L 233.652344 111.164062 L 217.699219 111.164062 "/>
+<g clip-path="url(#clip-3)">
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 248.601562 112.523438 C 240.089844 112.523438 234.007812 107.589844 232.148438 100.648438 L 242.949219 97 C 243.59375 99.648438 245.453125 101.4375 248.03125 101.4375 C 252.035156 101.4375 252.964844 98.359375 252.964844 93.925781 L 252.964844 60.515625 L 265.269531 60.515625 L 265.269531 93.851562 C 265.269531 101.867188 262.40625 112.523438 248.601562 112.523438 "/>
+</g>
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 295.3125 74.039062 L 288.875 91.421875 L 301.609375 91.421875 Z M 308.90625 111.164062 L 304.96875 101.222656 L 285.371094 101.222656 L 281.648438 111.164062 L 268.34375 111.164062 L 289.589844 60.515625 L 301.464844 60.515625 L 322.5 111.164062 L 308.90625 111.164062 "/>
+<g clip-path="url(#clip-4)">
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 350.324219 112.523438 C 334.726562 112.523438 323.066406 101.652344 323.066406 85.769531 C 323.066406 69.53125 335.085938 59.15625 350.535156 59.15625 C 357.617188 59.15625 365.273438 61.734375 369.496094 66.597656 L 361.195312 74.894531 C 358.90625 71.746094 354.828125 70.246094 350.964844 70.246094 C 342.453125 70.246094 336.371094 76.828125 336.371094 85.769531 C 336.371094 94.996094 342.308594 101.292969 350.75 101.292969 C 355.546875 101.292969 359.335938 99.148438 361.480469 96.144531 L 369.996094 104.15625 C 365.5625 109.304688 358.835938 112.523438 350.324219 112.523438 "/>
+</g>
+<g clip-path="url(#clip-5)">
+<path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 406.191406 111.164062 L 387.375 87.84375 L 387.230469 87.84375 L 387.230469 111.164062 L 375.214844 111.164062 L 375.214844 60.515625 L 387.230469 60.515625 L 387.230469 81.121094 L 387.445312 81.121094 L 405.546875 60.515625 L 420.855469 60.515625 L 399.035156 83.839844 L 422.144531 111.164062 L 406.191406 111.164062 "/>
+</g>
+</svg></h1><p>Four Premier League players. Finish the season on exactly 21, with every one of them scoring. Go over and you’re bust.</p><ul class="counts" id="counts"></ul></header>
+<nav><a href="#my-team">My team</a><a href="#leaderboard">Leaderboard</a><a href="#goals-by-player">Goals by player</a></nav>
+<main><section id="v-my-team"><div id="pick"><h3>Find your team</h3><p>Choose your name and this device will remember it.</p><select id="me" aria-label="Your name"><option value="">Choose your name</option></select></div><div id="mine"></div></section>
+<section id="v-leaderboard" hidden><div class="tools"><input id="q" type="search" placeholder="Find an entrant or player" aria-label="Find an entrant or player"><span id="date"></span></div>
+<ol id="board"><li>Loading the board…</li></ol></section>
+<section id="v-goals-by-player" hidden><h3>Goals by player</h3><ul id="players"></ul></section></main>
+<footer><p>The upright line on each bar marks 21. League goals only, and own goals don’t count.</p><p>“Can’t land on 21” means the players who haven’t scored yet would take the total past 21.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const day=s=>new Date(s.slice(0,10)+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'long'});
+const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+let D;
+const bar=e=>{const max=Math.max(28,e.total);return `<div class="bar" style="--l:${21/max*100}%" aria-hidden="true">${e.players.map(p=>`<i style="width:${p.goals/max*100}%${p.goals?'':';border:0'}"></i>`).join('')}</div>`};
+const store={get(){try{return localStorage.getItem('fbj-me')}catch{return null}},set(v){try{v?localStorage.setItem('fbj-me',v):localStorage.removeItem('fbj-me')}catch{}}};
+let me=store.get();
+const views=['my-team','leaderboard','goals-by-player'];
+function show(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):views[0];
+  for(const x of views)$('v-'+x).hidden=x!==v;
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));}
+addEventListener('hashchange',()=>{show();scrollTo(0,0)});show();
+const ord=n=>n+(['th','st','nd','rd'][n%100>10&&n%100<14?0:n%10]||'th');
+function mine(){const e=D.entries.find(e=>e.name===me);$('pick').hidden=!!e;$('mine').hidden=!e;if(!e)return;
+  const waiting=e.players.filter(p=>!p.goals).map(p=>p.name),tied=D.entries.filter(x=>x.rank===e.rank).length>1;
+  const say={won:'You’re on 21. Any more goals from your players and you’re bust.',in:`${21-e.total} more to reach 21. ${waiting.length?'Still waiting on '+waiting.join(', ')+' to score.':'All four of your players have scored.'}`,stuck:`You can’t land on 21, because ${waiting.join(', ')} still ${waiting.length>1?'have':'has'} to score.`,bust:'You’re bust.'}[e.status];
+  const picks=n=>D.players.find(p=>p.name===n)?.picked||1;
+  $('mine').innerHTML=`<h3><span>${esc(e.name)}</span><span>${+e.total} goals</span></h3><p class="sum">${tied?'Joint ':''}${ord(+e.rank)} of ${D.entries.length}. ${esc(say)}</p><div class="${esc(e.status)}">${bar(e)}</div>
+<table>${e.players.map(p=>{const o=picks(p.name)-1;return `<tr><td>${esc(p.name)}<small>${o?`Also picked by ${o} ${o===1?'other':'others'}`:'Only you picked them'}</small></td><td>${p.goals?+p.goals:'0'}</td></tr>`}).join('')}</table><button id="swap">Not you? Change name</button>`;
+  $('swap').onclick=()=>{me=null;store.set(null);$('me').value='';mine();$('me').focus()};}
+$('me').addEventListener('change',ev=>{if(!ev.target.value)return;me=ev.target.value;store.set(me);mine()});
+const tag=e=>({won:e.reached&&'On 21 since '+day(e.reached),in:`${21-e.total} to go`+(e.blanks?'':', all four have scored'),stuck:'Can’t land on 21',bust:'Bust'})[e.status];
+function draw(){
+  const q=fold($('q').value.trim()),rows=D.entries.filter(e=>fold([e.name,...e.players.map(p=>p.name)].join(' ')).includes(q));
+  $('board').innerHTML=rows.map(e=>{return `<li class="e ${esc(e.status)}"><span class="rank">${+e.rank}</span><h2>${esc(e.name)}<span class="tag">${esc(tag(e))}</span></h2><span class="total" aria-label="${+e.total} goals">${+e.total}</span>
+<div class="body">${bar(e)}
+<div class="ps">${e.players.map(p=>p.goals?`<span>${esc(p.name)} <b>${+p.goals}</b></span>`:`<span class="no">${esc(p.name)} yet to score</span>`).join('')}</div></div></li>`}).join('')||'<li>No entrant or player matches that.</li>';
+}
+$('q').addEventListener('input',()=>D&&draw());
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{D=d;
+  const n=s=>D.entries.filter(e=>e.status===s).length;
+  $('counts').innerHTML=[['won','on 21'],['in','still in'],['stuck','can’t land on 21'],['bust','bust']].filter(([s])=>s!=='stuck'||n(s)).map(([s,l])=>`<li><b>${n(s)}</b>${l}</li>`).join('');
+  $('date').textContent='Updated '+day(D.updated)+', '+D.updated.slice(11);draw();
+  $('me').insertAdjacentHTML('beforeend',D.entries.map(e=>e.name).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join(''));mine();
+  $('players').innerHTML=D.players.map(p=>`<li><span>${esc(p.name)}</span><small>${+p.picked} ${p.picked===1?'pick':'picks'}</small><b>${+p.goals}</b></li>`).join('');
+}).catch(()=>{$('pick').innerHTML='<h3>The scores didn’t load</h3><p>Refresh the page to try again.</p>';$('board').innerHTML='<li>The board didn’t load. Refresh the page to try again.</li>'});
+}</script></body></html>

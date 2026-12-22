@@ -1,0 +1,1476 @@
+{
+ "players": {
+  "Alex Scott": 503139,
+  "Ampadu": 199598,
+  "Andrey Santos": 532605,
+  "Anthony": 444180,
+  "Araujo": 445087,
+  "Archie Gray": 547701,
+  "Awoniyi": 210156,
+  "Barnes": 201666,
+  "Barry": 586309,
+  "Beto": 486385,
+  "Brennan Johnson": 242898,
+  "Brobbey": 441264,
+  "Bruno Fernandes": 141746,
+  "Bruno G": 208706,
+  "Buendia": 195546,
+  "Burn": 78916,
+  "Caicedo": 486672,
+  "Calafiori": 466075,
+  "Callum Wilson": 75115,
+  "Calvert-Lewin": 177815,
+  "Cherki": 466052,
+  "Colwill": 460028,
+  "Cunha": 430871,
+  "D Gomez": 514254,
+  "Damsgaard": 440089,
+  "Dango Outtara": 533463,
+  "Daniel Munoz": 247348,
+  "Dewsbury-Hall": 215413,
+  "Diallo": 493250,
+  "Doku": 248875,
+  "Dorgu": 596777,
+  "Dowman": 616077,
+  "Elliot Anderson": 215379,
+  "Emersonn": 543968,
+  "Enzo Fernandez": 448047,
+  "Enzo Le Fee": 484420,
+  "Estevao": 624773,
+  "Evanilson": 444102,
+  "Eze": 232413,
+  "Fatawu": 531442,
+  "Foden": 209244,
+  "Frimpong": 216094,
+  "Gabriel M": 226597,
+  "Gakpo": 243298,
+  "Gallagher": 232787,
+  "Garner": 232928,
+  "Gibbs-White": 222531,
+  "Gravenberch": 441266,
+  "Guehi": 209036,
+  "Guessand": 485337,
+  "Gvardiol": 477424,
+  "Hackney": 244860,
+  "Haji Wright": 176412,
+  "Harry Wilson": 153682,
+  "Hato": 551210,
+  "Havertz": 219847,
+  "Hinshelwood": 532529,
+  "Hudson-Odoi": 209046,
+  "Igor Jesus": 482973,
+  "Isak": 219168,
+  "Isidor": 437505,
+  "Ismaïla Sarr": 232185,
+  "Iwobi": 153133,
+  "Joao Pedro": 475168,
+  "João Gomes": 448089,
+  "Kerkez": 544877,
+  "Khalaili": 570794,
+  "Kluivert": 222683,
+  "Lewis-Potter": 249231,
+  "Mac Allister": 243016,
+  "Maddison": 172780,
+  "Madueke": 248857,
+  "Maguire": 95658,
+  "Mainoo": 516895,
+  "Mateus Fernandes": 551226,
+  "Matty Cash": 199796,
+  "Mbeumo": 446008,
+  "McBurnie": 169432,
+  "McGinn": 122806,
+  "McNeil": 433154,
+  "Merino": 195384,
+  "Mount": 184341,
+  "Murphy": 114243,
+  "Ndiaye": 440993,
+  "Neto": 247632,
+  "O'Reilly": 472769,
+  "Odegaard": 184029,
+  "Okafor": 435997,
+  "Osula": 538207,
+  "Palestra": 620109,
+  "Palmer": 244851,
+  "Porro": 441164,
+  "Quenda": 593117,
+  "Ramsey": 232653,
+  "Rayan": 499604,
+  "Reece James": 225796,
+  "Rice": 204480,
+  "Richarlison": 212319,
+  "Rio Ngumoha": 611922,
+  "Rodon": 214225,
+  "Rogers": 244850,
+  "Rohl": 513466,
+  "Ruben Dias": 171314,
+  "Rudoni": 480457,
+  "Saka": 223340,
+  "Savio": 510281,
+  "Schade": 513418,
+  "Semenyo": 437730,
+  "Sesko": 485711,
+  "Sessegnon": 184349,
+  "Shaw": 106760,
+  "Simms": 218997,
+  "Smith-Rowe": 209289,
+  "Solanke": 154566,
+  "Soucek": null,
+  "Stach": 466525,
+  "Szoboszlai": 424876,
+  "Tanaka": 248056,
+  "Tarkowski": 17761,
+  "Tavernier": 201658,
+  "Tel": 511499,
+  "Thiaw": 465642,
+  "Thomas-Asante": 230730,
+  "Tielemans": 166989,
+  "Timber": 445122,
+  "Tonali": 432422,
+  "Tzolis": 439509,
+  "Van De Ven": 491279,
+  "Van Dijk": 97032,
+  "Van Hecke": 469142,
+  "Welbeck": 50175,
+  "Wharton": 496221,
+  "Wirtz": 494595,
+  "Woltemade": 470313,
+  "Xavi Simons": 493362,
+  "Xhaka": 84450,
+  "Yoro": 550864,
+  "Zubimendi": 481655
+ },
+ "entries": [
+  {
+   "name": "Matty A",
+   "picks": [
+    "Caicedo",
+    "Gabriel M",
+    "Palestra",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Jamie S",
+   "picks": [
+    "Rice",
+    "Szoboszlai",
+    "Tzolis",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "George P",
+   "picks": [
+    "D Gomez",
+    "Eze",
+    "Hudson-Odoi",
+    "Ndiaye"
+   ]
+  },
+  {
+   "name": "Warren C",
+   "picks": [
+    "Gvardiol",
+    "Maguire",
+    "Van De Ven",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Nick B",
+   "picks": [
+    "McGinn",
+    "Rayan",
+    "Rice",
+    "Van Hecke"
+   ]
+  },
+  {
+   "name": "David L",
+   "picks": [
+    "Cherki",
+    "Enzo Le Fee",
+    "Iwobi",
+    "McGinn"
+   ]
+  },
+  {
+   "name": "James E",
+   "picks": [
+    "Gabriel M",
+    "Szoboszlai",
+    "Tonali",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "John P",
+   "picks": [
+    "Bruno G",
+    "Dorgu",
+    "McGinn",
+    "O'Reilly"
+   ]
+  },
+  {
+   "name": "Ryan L",
+   "picks": [
+    "Dewsbury-Hall",
+    "Gabriel M",
+    "Rice",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Ted C",
+   "picks": [
+    "Ampadu",
+    "Damsgaard",
+    "Iwobi",
+    "Tavernier"
+   ]
+  },
+  {
+   "name": "Tom O",
+   "picks": [
+    "Caicedo",
+    "O'Reilly",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Lewis A",
+   "picks": [
+    "Gabriel M",
+    "O'Reilly",
+    "Rice",
+    "Thiaw"
+   ]
+  },
+  {
+   "name": "Tucker",
+   "picks": [
+    "Barry",
+    "D Gomez",
+    "Eze",
+    "Harry Wilson"
+   ]
+  },
+  {
+   "name": "Josh O",
+   "picks": [
+    "Araujo",
+    "Estevao",
+    "Foden",
+    "Palestra"
+   ]
+  },
+  {
+   "name": "Tony W",
+   "picks": [
+    "Bruno G",
+    "Rice",
+    "Sesko",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Adam L",
+   "picks": [
+    "Elliot Anderson",
+    "McBurnie",
+    "Rogers",
+    "Tavernier"
+   ]
+  },
+  {
+   "name": "Tony P",
+   "picks": [
+    "Eze",
+    "Gabriel M",
+    "Porro",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Johnny P",
+   "picks": [
+    "Harry Wilson",
+    "Ismaïla Sarr",
+    "Maddison",
+    "O'Reilly"
+   ]
+  },
+  {
+   "name": "Matt J",
+   "picks": [
+    "Cunha",
+    "Evanilson",
+    "Isidor",
+    "O'Reilly"
+   ]
+  },
+  {
+   "name": "Eli J",
+   "picks": [
+    "Cherki",
+    "Garner",
+    "Porro",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Isaac J",
+   "picks": [
+    "Beto",
+    "Evanilson",
+    "Harry Wilson",
+    "McBurnie"
+   ]
+  },
+  {
+   "name": "Aaron J",
+   "picks": [
+    "O'Reilly",
+    "Rogers",
+    "Simms",
+    "Zubimendi"
+   ]
+  },
+  {
+   "name": "Finnegan",
+   "picks": [
+    "Bruno G",
+    "Gabriel M",
+    "Havertz",
+    "Tzolis"
+   ]
+  },
+  {
+   "name": "Dan D",
+   "picks": [
+    "Dango Outtara",
+    "Guessand",
+    "Hackney",
+    "Tavernier"
+   ]
+  },
+  {
+   "name": "Neil A",
+   "picks": [
+    "Cherki",
+    "McGinn",
+    "Szoboszlai",
+    "Welbeck"
+   ]
+  },
+  {
+   "name": "Chris Cowburn",
+   "picks": [
+    "Maddison",
+    "Porro",
+    "Solanke",
+    "Tonali"
+   ]
+  },
+  {
+   "name": "Callum L",
+   "picks": [
+    "Caicedo",
+    "Quenda",
+    "Rogers",
+    "Welbeck"
+   ]
+  },
+  {
+   "name": "Phil B",
+   "picks": [
+    "Barnes",
+    "Fatawu",
+    "Maddison",
+    "Maguire"
+   ]
+  },
+  {
+   "name": "Mike S",
+   "picks": [
+    "Doku",
+    "Hudson-Odoi",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Jack W",
+   "picks": [
+    "Brobbey",
+    "Daniel Munoz",
+    "Dorgu",
+    "Rayan"
+   ]
+  },
+  {
+   "name": "Marcus L",
+   "picks": [
+    "Anthony",
+    "Enzo Le Fee",
+    "McGinn",
+    "Rudoni"
+   ]
+  },
+  {
+   "name": "Andrew B",
+   "picks": [
+    "Bruno Fernandes",
+    "Rice",
+    "Reece James",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "James B",
+   "picks": [
+    "Gabriel M",
+    "O'Reilly",
+    "Van Dijk",
+    "Van De Ven"
+   ]
+  },
+  {
+   "name": "Coyle",
+   "picks": [
+    "O'Reilly",
+    "Saka",
+    "Tielemans",
+    "Wirtz"
+   ]
+  },
+  {
+   "name": "Steve D",
+   "picks": [
+    "Emersonn",
+    "Gallagher",
+    "Khalaili",
+    "Mainoo"
+   ]
+  },
+  {
+   "name": "Ben Collins",
+   "picks": [
+    "Enzo Le Fee",
+    "McGinn",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Steve F",
+   "picks": [
+    "João Gomes",
+    "Mateus Fernandes",
+    "Rogers",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Max F",
+   "picks": [
+    "Cherki",
+    "Rice",
+    "Rogers",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Daisy M",
+   "picks": [
+    "Callum Wilson",
+    "Dewsbury-Hall",
+    "Estevao",
+    "Evanilson"
+   ]
+  },
+  {
+   "name": "Jon W",
+   "picks": [
+    "Gakpo",
+    "Guehi",
+    "Haji Wright",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Bryan M",
+   "picks": [
+    "Caicedo",
+    "Foden",
+    "Maddison",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Eddie D",
+   "picks": [
+    "Andrey Santos",
+    "Doku",
+    "Gravenberch",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Mark F",
+   "picks": [
+    "Gabriel M",
+    "Mateus Fernandes",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Tony F",
+   "picks": [
+    "Doku",
+    "Elliot Anderson",
+    "O'Reilly",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Mark Davis",
+   "picks": [
+    "Bruno Fernandes",
+    "Maguire",
+    "Rice",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Eddie O",
+   "picks": [
+    "Reece James",
+    "Rice",
+    "Rogers",
+    "Wirtz"
+   ]
+  },
+  {
+   "name": "Lawrence H",
+   "picks": [
+    "Rice",
+    "McGinn",
+    "Elliot Anderson",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Sam J",
+   "picks": [
+    "Calafiori",
+    "Cherki",
+    "Gabriel M",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Mark Davies",
+   "picks": [
+    "Burn",
+    "Eze",
+    "Gabriel M",
+    "McGinn"
+   ]
+  },
+  {
+   "name": "Charlie Davies",
+   "picks": [
+    "Doku",
+    "Mac Allister",
+    "Rice",
+    "Reece James"
+   ]
+  },
+  {
+   "name": "Dylan Davies",
+   "picks": [
+    "McGinn",
+    "O'Reilly",
+    "Tielemans",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Anna Davies",
+   "picks": [
+    "Bruno G",
+    "Matty Cash",
+    "Rayan",
+    "Richarlison"
+   ]
+  },
+  {
+   "name": "Will Phillips",
+   "picks": [
+    "Calafiori",
+    "Reece James",
+    "Sesko",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Matt H",
+   "picks": [
+    "Bruno G",
+    "Gabriel M",
+    "Odegaard",
+    "Rice"
+   ]
+  },
+  {
+   "name": "David C",
+   "picks": [
+    "Awoniyi",
+    "Neto",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Sam B",
+   "picks": [
+    "Harry Wilson",
+    "Mbeumo",
+    "Rice",
+    "Semenyo"
+   ]
+  },
+  {
+   "name": "Billy B",
+   "picks": [
+    "Gabriel M",
+    "Odegaard",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Josh L",
+   "picks": [
+    "Cunha",
+    "Rice",
+    "Tarkowski",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Towse",
+   "picks": [
+    "Buendia",
+    "Evanilson",
+    "Eze",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Jonny A",
+   "picks": [
+    "Bruno G",
+    "Estevao",
+    "O'Reilly",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Craig L",
+   "picks": [
+    "Bruno Fernandes",
+    "Foden",
+    "Van De Ven",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Harry C",
+   "picks": [
+    "Buendia",
+    "Dewsbury-Hall",
+    "Okafor",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Ben Carson",
+   "picks": [
+    "McGinn",
+    "Rice",
+    "Szoboszlai",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Ralph S",
+   "picks": [
+    "Doku",
+    "Dowman",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Luke E",
+   "picks": [
+    "McGinn",
+    "Rice",
+    "Soucek",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Caleb R",
+   "picks": [
+    "Bruno G",
+    "Gabriel M",
+    "Rice",
+    "Tzolis"
+   ]
+  },
+  {
+   "name": "Keith G",
+   "picks": [
+    "Madueke",
+    "Rogers",
+    "Tanaka",
+    "Wirtz"
+   ]
+  },
+  {
+   "name": "Conor B",
+   "picks": [
+    "Dango Outtara",
+    "Mateus Fernandes",
+    "Stach",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Neil D",
+   "picks": [
+    "Colwill",
+    "Hato",
+    "Joao Pedro",
+    "Reece James"
+   ]
+  },
+  {
+   "name": "Michael L",
+   "picks": [
+    "Dewsbury-Hall",
+    "Gvardiol",
+    "Ramsey",
+    "Stach"
+   ]
+  },
+  {
+   "name": "Felix R",
+   "picks": [
+    "Harry Wilson",
+    "Tzolis",
+    "Van Hecke",
+    "Wharton"
+   ]
+  },
+  {
+   "name": "Pyle",
+   "picks": [
+    "Mac Allister",
+    "Smith-Rowe",
+    "Szoboszlai",
+    "Thiaw"
+   ]
+  },
+  {
+   "name": "Bruno",
+   "picks": [
+    "Enzo Le Fee",
+    "O'Reilly",
+    "Stach",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Alan F",
+   "picks": [
+    "Gabriel M",
+    "O'Reilly",
+    "Szoboszlai",
+    "Timber"
+   ]
+  },
+  {
+   "name": "Tom D",
+   "picks": [
+    "Bruno G",
+    "Elliot Anderson",
+    "Hackney",
+    "Rohl"
+   ]
+  },
+  {
+   "name": "Sam Q",
+   "picks": [
+    "Evanilson",
+    "Gabriel M",
+    "McGinn",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Jack Q",
+   "picks": [
+    "Daniel Munoz",
+    "Isak",
+    "Welbeck",
+    "Xhaka"
+   ]
+  },
+  {
+   "name": "Ashton G",
+   "picks": [
+    "Mateus Fernandes",
+    "Porro",
+    "Tonali",
+    "Van De Ven"
+   ]
+  },
+  {
+   "name": "Michal B",
+   "picks": [
+    "Caicedo",
+    "Diallo",
+    "Enzo Fernandez",
+    "Gabriel M"
+   ]
+  },
+  {
+   "name": "Will Page",
+   "picks": [
+    "Eze",
+    "Havertz",
+    "McGinn",
+    "Saka"
+   ]
+  },
+  {
+   "name": "Steve Bate",
+   "picks": [
+    "D Gomez",
+    "McGinn",
+    "Rice",
+    "Tavernier"
+   ]
+  },
+  {
+   "name": "Chris Bate",
+   "picks": [
+    "Maddison",
+    "Odegaard",
+    "Szoboszlai",
+    "Tielemans"
+   ]
+  },
+  {
+   "name": "Simon C",
+   "picks": [
+    "Dango Outtara",
+    "Daniel Munoz",
+    "Hinshelwood",
+    "Murphy"
+   ]
+  },
+  {
+   "name": "Tom B",
+   "picks": [
+    "Andrey Santos",
+    "Cunha",
+    "Mount",
+    "Yoro"
+   ]
+  },
+  {
+   "name": "Dan F",
+   "picks": [
+    "Archie Gray",
+    "Tonali",
+    "Van Hecke",
+    "Xavi Simons"
+   ]
+  },
+  {
+   "name": "Kyle E",
+   "picks": [
+    "Gabriel M",
+    "Porro",
+    "Rice",
+    "Rogers"
+   ]
+  },
+  {
+   "name": "Tom C",
+   "picks": [
+    "Bruno G",
+    "Calafiori",
+    "Rice",
+    "Saka"
+   ]
+  },
+  {
+   "name": "Zenon",
+   "picks": [
+    "Bruno G",
+    "Harry Wilson",
+    "Rodon",
+    "Timber"
+   ]
+  },
+  {
+   "name": "Tom N",
+   "picks": [
+    "Gabriel M",
+    "Gvardiol",
+    "Szoboszlai",
+    "Tonali"
+   ]
+  },
+  {
+   "name": "Shaun C",
+   "picks": [
+    "Bruno G",
+    "Gabriel M",
+    "Harry Wilson",
+    "Stach"
+   ]
+  },
+  {
+   "name": "Archie R",
+   "picks": [
+    "Iwobi",
+    "McNeil",
+    "O'Reilly",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Eliza R",
+   "picks": [
+    "Alex Scott",
+    "Bruno G",
+    "Maguire",
+    "McNeil"
+   ]
+  },
+  {
+   "name": "Tom DB",
+   "picks": [
+    "Gabriel M",
+    "McGinn",
+    "Semenyo",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Kieron D",
+   "picks": [
+    "Doku",
+    "Gabriel M",
+    "Joao Pedro",
+    "Mateus Fernandes"
+   ]
+  },
+  {
+   "name": "Len P",
+   "picks": [
+    "Cherki",
+    "Eze",
+    "Reece James",
+    "Rudoni"
+   ]
+  },
+  {
+   "name": "Ann P",
+   "picks": [
+    "Bruno G",
+    "Gibbs-White",
+    "Rice",
+    "Tielemans"
+   ]
+  },
+  {
+   "name": "Phil J",
+   "picks": [
+    "Dorgu",
+    "Hudson-Odoi",
+    "Rayan",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Ethan J",
+   "picks": [
+    "Kerkez",
+    "Rayan",
+    "Schade",
+    "Tonali"
+   ]
+  },
+  {
+   "name": "Archie L",
+   "picks": [
+    "Merino",
+    "Ndiaye",
+    "O'Reilly",
+    "Tavernier"
+   ]
+  },
+  {
+   "name": "Ben S",
+   "picks": [
+    "Bruno G",
+    "Calafiori",
+    "Calvert-Lewin",
+    "Shaw"
+   ]
+  },
+  {
+   "name": "Chris Croal",
+   "picks": [
+    "Barnes",
+    "Evanilson",
+    "Palmer",
+    "Welbeck"
+   ]
+  },
+  {
+   "name": "Harry G",
+   "picks": [
+    "Caicedo",
+    "Estevao",
+    "Thomas-Asante",
+    "Wirtz"
+   ]
+  },
+  {
+   "name": "Sam S",
+   "picks": [
+    "Dewsbury-Hall",
+    "McGinn",
+    "Rice",
+    "Xhaka"
+   ]
+  },
+  {
+   "name": "Pete H",
+   "picks": [
+    "Bruno G",
+    "Elliot Anderson",
+    "Gabriel M",
+    "Maddison"
+   ]
+  },
+  {
+   "name": "Max H",
+   "picks": [
+    "Bruno G",
+    "Mateus Fernandes",
+    "Rogers",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Olly H",
+   "picks": [
+    "Dewsbury-Hall",
+    "O'Reilly",
+    "Ramsey",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Charlie H",
+   "picks": [
+    "Cunha",
+    "Eze",
+    "Rice",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Lizzie M",
+   "picks": [
+    "Cherki",
+    "Isidor",
+    "Neto",
+    "Saka"
+   ]
+  },
+  {
+   "name": "Oscar D",
+   "picks": [
+    "Burn",
+    "Calafiori",
+    "Gibbs-White",
+    "Guehi"
+   ]
+  },
+  {
+   "name": "Cian P",
+   "picks": [
+    "Doku",
+    "Garner",
+    "Iwobi",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Dom P",
+   "picks": [
+    "Eze",
+    "Mbeumo",
+    "Rogers",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Loz J",
+   "picks": [
+    "Dorgu",
+    "Harry Wilson",
+    "Lewis-Potter",
+    "Rudoni"
+   ]
+  },
+  {
+   "name": "Ben G",
+   "picks": [
+    "Gabriel M",
+    "Rice",
+    "Van Dijk",
+    "Welbeck"
+   ]
+  },
+  {
+   "name": "Rob M",
+   "picks": [
+    "Buendia",
+    "Gravenberch",
+    "Osula",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Leo M",
+   "picks": [
+    "Mac Allister",
+    "McGinn",
+    "O'Reilly",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Bobby C",
+   "picks": [
+    "Szoboszlai",
+    "Tel",
+    "Tonali",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Adam C",
+   "picks": [
+    "Mateus Fernandes",
+    "Rogers",
+    "Szoboszlai",
+    "Van De Ven"
+   ]
+  },
+  {
+   "name": "Jack M",
+   "picks": [
+    "Dewsbury-Hall",
+    "Mateus Fernandes",
+    "O'Reilly",
+    "Rio Ngumoha"
+   ]
+  },
+  {
+   "name": "Mark Doyle",
+   "picks": [
+    "Brennan Johnson",
+    "Bruno G",
+    "Tielemans",
+    "Wirtz"
+   ]
+  },
+  {
+   "name": "Ian W",
+   "picks": [
+    "Eze",
+    "Guehi",
+    "Porro",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Milan H",
+   "picks": [
+    "Enzo Le Fee",
+    "Hinshelwood",
+    "Mateus Fernandes",
+    "Stach"
+   ]
+  },
+  {
+   "name": "Michael K",
+   "picks": [
+    "Calafiori",
+    "Gabriel M",
+    "Havertz",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Terry B",
+   "picks": [
+    "Gabriel M",
+    "Odegaard",
+    "Palmer",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Matt W",
+   "picks": [
+    "Bruno G",
+    "McGinn",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Charlie P",
+   "picks": [
+    "Daniel Munoz",
+    "Guehi",
+    "Semenyo",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "James W",
+   "picks": [
+    "Barnes",
+    "Evanilson",
+    "Okafor",
+    "Wirtz"
+   ]
+  },
+  {
+   "name": "Jai G",
+   "picks": [
+    "Dewsbury-Hall",
+    "Rice",
+    "Sessegnon",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Joe C",
+   "picks": [
+    "Barnes",
+    "Rice",
+    "Szoboszlai",
+    "Tel"
+   ]
+  },
+  {
+   "name": "James R",
+   "picks": [
+    "Cherki",
+    "Havertz",
+    "Madueke",
+    "Maguire"
+   ]
+  },
+  {
+   "name": "Alfie H",
+   "picks": [
+    "Cunha",
+    "Eze",
+    "Matty Cash",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Richard B",
+   "picks": [
+    "Guehi",
+    "McGinn",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Billy L",
+   "picks": [
+    "Dewsbury-Hall",
+    "Foden",
+    "Kluivert",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Alex E",
+   "picks": [
+    "McGinn",
+    "Ramsey",
+    "Rogers",
+    "Tielemans"
+   ]
+  },
+  {
+   "name": "Mark B",
+   "picks": [
+    "Enzo Le Fee",
+    "Gravenberch",
+    "Hinshelwood",
+    "Mateus Fernandes"
+   ]
+  },
+  {
+   "name": "Judd S",
+   "picks": [
+    "Barnes",
+    "Diallo",
+    "Gabriel M",
+    "Merino"
+   ]
+  },
+  {
+   "name": "Jack H",
+   "picks": [
+    "Igor Jesus",
+    "Ismaïla Sarr",
+    "McBurnie",
+    "Porro"
+   ]
+  },
+  {
+   "name": "Amy F",
+   "picks": [
+    "O'Reilly",
+    "Ruben Dias",
+    "Szoboszlai",
+    "Woltemade"
+   ]
+  },
+  {
+   "name": "Joe F",
+   "picks": [
+    "Buendia",
+    "Burn",
+    "Gabriel M",
+    "Rice"
+   ]
+  },
+  {
+   "name": "Henry S",
+   "picks": [
+    "Bruno G",
+    "Palmer",
+    "Rice",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Adam T",
+   "picks": [
+    "Mbeumo",
+    "Porro",
+    "Szoboszlai",
+    "Welbeck"
+   ]
+  },
+  {
+   "name": "Kyle P",
+   "picks": [
+    "Dewsbury-Hall",
+    "McGinn",
+    "Rice",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Gary G",
+   "picks": [
+    "Barnes",
+    "Buendia",
+    "Merino",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Ryan B",
+   "picks": [
+    "Elliot Anderson",
+    "Harry Wilson",
+    "Porro",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Miles W",
+   "picks": [
+    "Buendia",
+    "Colwill",
+    "Ismaïla Sarr",
+    "Tielemans"
+   ]
+  },
+  {
+   "name": "Scott B",
+   "picks": [
+    "Frimpong",
+    "Gravenberch",
+    "Szoboszlai",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Nick D",
+   "picks": [
+    "Gabriel M",
+    "Iwobi",
+    "Savio",
+    "Van Dijk"
+   ]
+  },
+  {
+   "name": "Oli M",
+   "picks": [
+    "Bruno Fernandes",
+    "Gabriel M",
+    "McGinn",
+    "Szoboszlai"
+   ]
+  },
+  {
+   "name": "Paul S",
+   "picks": [
+    "Calafiori",
+    "Gabriel M",
+    "Havertz",
+    "Saka"
+   ]
+  }
+ ]
+}

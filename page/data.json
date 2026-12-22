@@ -1,0 +1,4398 @@
+{
+ "updated": "2026-12-22T11:43",
+ "entries": [
+  {
+   "name": "James W",
+   "players": [
+    {
+     "name": "Barnes",
+     "goals": 8
+    },
+    {
+     "name": "Evanilson",
+     "goals": 6
+    },
+    {
+     "name": "Okafor",
+     "goals": 4
+    },
+    {
+     "name": "Wirtz",
+     "goals": 3
+    }
+   ],
+   "total": 21,
+   "blanks": 0,
+   "status": "won",
+   "reached": "2026-12-19",
+   "rank": 1
+  },
+  {
+   "name": "Adam L",
+   "players": [
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "McBurnie",
+     "goals": 7
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Tavernier",
+     "goals": 6
+    }
+   ],
+   "total": 20,
+   "blanks": 0,
+   "status": "in",
+   "rank": 2
+  },
+  {
+   "name": "Chris Croal",
+   "players": [
+    {
+     "name": "Barnes",
+     "goals": 8
+    },
+    {
+     "name": "Evanilson",
+     "goals": 6
+    },
+    {
+     "name": "Palmer",
+     "goals": 4
+    },
+    {
+     "name": "Welbeck",
+     "goals": 0
+    }
+   ],
+   "total": 18,
+   "blanks": 1,
+   "status": "in",
+   "rank": 3
+  },
+  {
+   "name": "Ben S",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Calvert-Lewin",
+     "goals": 9
+    },
+    {
+     "name": "Shaw",
+     "goals": 1
+    }
+   ],
+   "total": 14,
+   "blanks": 0,
+   "status": "in",
+   "rank": 4
+  },
+  {
+   "name": "Daisy M",
+   "players": [
+    {
+     "name": "Callum Wilson",
+     "goals": 2
+    },
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Estevao",
+     "goals": 2
+    },
+    {
+     "name": "Evanilson",
+     "goals": 6
+    }
+   ],
+   "total": 14,
+   "blanks": 0,
+   "status": "in",
+   "rank": 4
+  },
+  {
+   "name": "Lizzie M",
+   "players": [
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "Isidor",
+     "goals": 3
+    },
+    {
+     "name": "Neto",
+     "goals": 3
+    },
+    {
+     "name": "Saka",
+     "goals": 3
+    }
+   ],
+   "total": 14,
+   "blanks": 0,
+   "status": "in",
+   "rank": 4
+  },
+  {
+   "name": "Oli M",
+   "players": [
+    {
+     "name": "Bruno Fernandes",
+     "goals": 7
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 14,
+   "blanks": 0,
+   "status": "in",
+   "rank": 4
+  },
+  {
+   "name": "Terry B",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Odegaard",
+     "goals": 5
+    },
+    {
+     "name": "Palmer",
+     "goals": 4
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 14,
+   "blanks": 0,
+   "status": "in",
+   "rank": 4
+  },
+  {
+   "name": "Chris Bate",
+   "players": [
+    {
+     "name": "Maddison",
+     "goals": 4
+    },
+    {
+     "name": "Odegaard",
+     "goals": 5
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Tielemans",
+     "goals": 1
+    }
+   ],
+   "total": 13,
+   "blanks": 0,
+   "status": "in",
+   "rank": 9
+  },
+  {
+   "name": "Dom P",
+   "players": [
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Mbeumo",
+     "goals": 5
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 13,
+   "blanks": 1,
+   "status": "in",
+   "rank": 9
+  },
+  {
+   "name": "Isaac J",
+   "players": [
+    {
+     "name": "Beto",
+     "goals": 0
+    },
+    {
+     "name": "Evanilson",
+     "goals": 6
+    },
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "McBurnie",
+     "goals": 7
+    }
+   ],
+   "total": 13,
+   "blanks": 2,
+   "status": "in",
+   "rank": 9
+  },
+  {
+   "name": "James R",
+   "players": [
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "Havertz",
+     "goals": 6
+    },
+    {
+     "name": "Madueke",
+     "goals": 2
+    },
+    {
+     "name": "Maguire",
+     "goals": 0
+    }
+   ],
+   "total": 13,
+   "blanks": 1,
+   "status": "in",
+   "rank": 9
+  },
+  {
+   "name": "Tucker",
+   "players": [
+    {
+     "name": "Barry",
+     "goals": 7
+    },
+    {
+     "name": "D Gomez",
+     "goals": 4
+    },
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    }
+   ],
+   "total": 13,
+   "blanks": 1,
+   "status": "in",
+   "rank": 9
+  },
+  {
+   "name": "Will Page",
+   "players": [
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Havertz",
+     "goals": 6
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Saka",
+     "goals": 3
+    }
+   ],
+   "total": 13,
+   "blanks": 0,
+   "status": "in",
+   "rank": 9
+  },
+  {
+   "name": "Finnegan",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Havertz",
+     "goals": 6
+    },
+    {
+     "name": "Tzolis",
+     "goals": 1
+    }
+   ],
+   "total": 12,
+   "blanks": 0,
+   "status": "in",
+   "rank": 15
+  },
+  {
+   "name": "Joe C",
+   "players": [
+    {
+     "name": "Barnes",
+     "goals": 8
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Tel",
+     "goals": 1
+    }
+   ],
+   "total": 12,
+   "blanks": 1,
+   "status": "in",
+   "rank": 15
+  },
+  {
+   "name": "Matt J",
+   "players": [
+    {
+     "name": "Cunha",
+     "goals": 3
+    },
+    {
+     "name": "Evanilson",
+     "goals": 6
+    },
+    {
+     "name": "Isidor",
+     "goals": 3
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    }
+   ],
+   "total": 12,
+   "blanks": 1,
+   "status": "in",
+   "rank": 15
+  },
+  {
+   "name": "Paul S",
+   "players": [
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Havertz",
+     "goals": 6
+    },
+    {
+     "name": "Saka",
+     "goals": 3
+    }
+   ],
+   "total": 12,
+   "blanks": 0,
+   "status": "in",
+   "rank": 15
+  },
+  {
+   "name": "Phil B",
+   "players": [
+    {
+     "name": "Barnes",
+     "goals": 8
+    },
+    {
+     "name": "Fatawu",
+     "goals": 0
+    },
+    {
+     "name": "Maddison",
+     "goals": 4
+    },
+    {
+     "name": "Maguire",
+     "goals": 0
+    }
+   ],
+   "total": 12,
+   "blanks": 2,
+   "status": "in",
+   "rank": 15
+  },
+  {
+   "name": "Steve Bate",
+   "players": [
+    {
+     "name": "D Gomez",
+     "goals": 4
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Tavernier",
+     "goals": 6
+    }
+   ],
+   "total": 12,
+   "blanks": 1,
+   "status": "in",
+   "rank": 15
+  },
+  {
+   "name": "David L",
+   "players": [
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "Iwobi",
+     "goals": 1
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    }
+   ],
+   "total": 11,
+   "blanks": 0,
+   "status": "in",
+   "rank": 21
+  },
+  {
+   "name": "Keith G",
+   "players": [
+    {
+     "name": "Madueke",
+     "goals": 2
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Tanaka",
+     "goals": 0
+    },
+    {
+     "name": "Wirtz",
+     "goals": 3
+    }
+   ],
+   "total": 11,
+   "blanks": 1,
+   "status": "in",
+   "rank": 21
+  },
+  {
+   "name": "Len P",
+   "players": [
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Reece James",
+     "goals": 0
+    },
+    {
+     "name": "Rudoni",
+     "goals": 4
+    }
+   ],
+   "total": 11,
+   "blanks": 1,
+   "status": "in",
+   "rank": 21
+  },
+  {
+   "name": "Marcus L",
+   "players": [
+    {
+     "name": "Anthony",
+     "goals": 2
+    },
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rudoni",
+     "goals": 4
+    }
+   ],
+   "total": 11,
+   "blanks": 0,
+   "status": "in",
+   "rank": 21
+  },
+  {
+   "name": "Max F",
+   "players": [
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 11,
+   "blanks": 2,
+   "status": "in",
+   "rank": 21
+  },
+  {
+   "name": "Sam J",
+   "players": [
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 11,
+   "blanks": 0,
+   "status": "in",
+   "rank": 21
+  },
+  {
+   "name": "Alex E",
+   "players": [
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Ramsey",
+     "goals": 1
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Tielemans",
+     "goals": 1
+    }
+   ],
+   "total": 10,
+   "blanks": 0,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Andrew B",
+   "players": [
+    {
+     "name": "Bruno Fernandes",
+     "goals": 7
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Reece James",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 10,
+   "blanks": 2,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Billy B",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Odegaard",
+     "goals": 5
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 10,
+   "blanks": 1,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Judd S",
+   "players": [
+    {
+     "name": "Barnes",
+     "goals": 8
+    },
+    {
+     "name": "Diallo",
+     "goals": 0
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Merino",
+     "goals": 0
+    }
+   ],
+   "total": 10,
+   "blanks": 2,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Loz J",
+   "players": [
+    {
+     "name": "Dorgu",
+     "goals": 1
+    },
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Lewis-Potter",
+     "goals": 5
+    },
+    {
+     "name": "Rudoni",
+     "goals": 4
+    }
+   ],
+   "total": 10,
+   "blanks": 1,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Matt H",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Odegaard",
+     "goals": 5
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 10,
+   "blanks": 1,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Neil A",
+   "players": [
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Welbeck",
+     "goals": 0
+    }
+   ],
+   "total": 10,
+   "blanks": 1,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Pete H",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Maddison",
+     "goals": 4
+    }
+   ],
+   "total": 10,
+   "blanks": 0,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Sam Q",
+   "players": [
+    {
+     "name": "Evanilson",
+     "goals": 6
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 10,
+   "blanks": 1,
+   "status": "in",
+   "rank": 27
+  },
+  {
+   "name": "Adam C",
+   "players": [
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Van De Ven",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 2,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Bryan M",
+   "players": [
+    {
+     "name": "Caicedo",
+     "goals": 1
+    },
+    {
+     "name": "Foden",
+     "goals": 1
+    },
+    {
+     "name": "Maddison",
+     "goals": 4
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 9,
+   "blanks": 0,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Dan D",
+   "players": [
+    {
+     "name": "Dango Outtara",
+     "goals": 3
+    },
+    {
+     "name": "Guessand",
+     "goals": 0
+    },
+    {
+     "name": "Hackney",
+     "goals": 0
+    },
+    {
+     "name": "Tavernier",
+     "goals": 6
+    }
+   ],
+   "total": 9,
+   "blanks": 2,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Eddie O",
+   "players": [
+    {
+     "name": "Reece James",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Wirtz",
+     "goals": 3
+    }
+   ],
+   "total": 9,
+   "blanks": 2,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Gary G",
+   "players": [
+    {
+     "name": "Barnes",
+     "goals": 8
+    },
+    {
+     "name": "Buendia",
+     "goals": 1
+    },
+    {
+     "name": "Merino",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 2,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Harry C",
+   "players": [
+    {
+     "name": "Buendia",
+     "goals": 1
+    },
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Okafor",
+     "goals": 4
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 1,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Jack H",
+   "players": [
+    {
+     "name": "Igor Jesus",
+     "goals": 2
+    },
+    {
+     "name": "Ismaïla Sarr",
+     "goals": 0
+    },
+    {
+     "name": "McBurnie",
+     "goals": 7
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 2,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Kyle P",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 9,
+   "blanks": 1,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Max H",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 2,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Michael K",
+   "players": [
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Havertz",
+     "goals": 6
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 1,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Towse",
+   "players": [
+    {
+     "name": "Buendia",
+     "goals": 1
+    },
+    {
+     "name": "Evanilson",
+     "goals": 6
+    },
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 1,
+   "status": "in",
+   "rank": 36
+  },
+  {
+   "name": "Adam T",
+   "players": [
+    {
+     "name": "Mbeumo",
+     "goals": 5
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Welbeck",
+     "goals": 0
+    }
+   ],
+   "total": 8,
+   "blanks": 2,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Alfie H",
+   "players": [
+    {
+     "name": "Cunha",
+     "goals": 3
+    },
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Matty Cash",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Ben Collins",
+   "players": [
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Billy L",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Foden",
+     "goals": 1
+    },
+    {
+     "name": "Kluivert",
+     "goals": 3
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Craig L",
+   "players": [
+    {
+     "name": "Bruno Fernandes",
+     "goals": 7
+    },
+    {
+     "name": "Foden",
+     "goals": 1
+    },
+    {
+     "name": "Van De Ven",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 8,
+   "blanks": 2,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "David C",
+   "players": [
+    {
+     "name": "Awoniyi",
+     "goals": 2
+    },
+    {
+     "name": "Neto",
+     "goals": 3
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Harry G",
+   "players": [
+    {
+     "name": "Caicedo",
+     "goals": 1
+    },
+    {
+     "name": "Estevao",
+     "goals": 2
+    },
+    {
+     "name": "Thomas-Asante",
+     "goals": 2
+    },
+    {
+     "name": "Wirtz",
+     "goals": 3
+    }
+   ],
+   "total": 8,
+   "blanks": 0,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Jai G",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Sessegnon",
+     "goals": 1
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Jonny A",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Estevao",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Kieron D",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 1
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Joao Pedro",
+     "goals": 5
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Kyle E",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    }
+   ],
+   "total": 8,
+   "blanks": 2,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Matt W",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 8,
+   "blanks": 1,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Steve F",
+   "players": [
+    {
+     "name": "João Gomes",
+     "goals": 2
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 8,
+   "blanks": 2,
+   "status": "in",
+   "rank": 47
+  },
+  {
+   "name": "Aaron J",
+   "players": [
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Simms",
+     "goals": 1
+    },
+    {
+     "name": "Zubimendi",
+     "goals": 0
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Ann P",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Gibbs-White",
+     "goals": 3
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Tielemans",
+     "goals": 1
+    }
+   ],
+   "total": 7,
+   "blanks": 1,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Archie L",
+   "players": [
+    {
+     "name": "Merino",
+     "goals": 0
+    },
+    {
+     "name": "Ndiaye",
+     "goals": 1
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Tavernier",
+     "goals": 6
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Callum L",
+   "players": [
+    {
+     "name": "Caicedo",
+     "goals": 1
+    },
+    {
+     "name": "Quenda",
+     "goals": 0
+    },
+    {
+     "name": "Rogers",
+     "goals": 6
+    },
+    {
+     "name": "Welbeck",
+     "goals": 0
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Coyle",
+   "players": [
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Saka",
+     "goals": 3
+    },
+    {
+     "name": "Tielemans",
+     "goals": 1
+    },
+    {
+     "name": "Wirtz",
+     "goals": 3
+    }
+   ],
+   "total": 7,
+   "blanks": 1,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "George P",
+   "players": [
+    {
+     "name": "D Gomez",
+     "goals": 4
+    },
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Hudson-Odoi",
+     "goals": 0
+    },
+    {
+     "name": "Ndiaye",
+     "goals": 1
+    }
+   ],
+   "total": 7,
+   "blanks": 1,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Henry S",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Palmer",
+     "goals": 4
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Jack Q",
+   "players": [
+    {
+     "name": "Daniel Munoz",
+     "goals": 0
+    },
+    {
+     "name": "Isak",
+     "goals": 7
+    },
+    {
+     "name": "Welbeck",
+     "goals": 0
+    },
+    {
+     "name": "Xhaka",
+     "goals": 0
+    }
+   ],
+   "total": 7,
+   "blanks": 3,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Mark Davis",
+   "players": [
+    {
+     "name": "Bruno Fernandes",
+     "goals": 7
+    },
+    {
+     "name": "Maguire",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 7,
+   "blanks": 3,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Mark Doyle",
+   "players": [
+    {
+     "name": "Brennan Johnson",
+     "goals": 0
+    },
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Tielemans",
+     "goals": 1
+    },
+    {
+     "name": "Wirtz",
+     "goals": 3
+    }
+   ],
+   "total": 7,
+   "blanks": 1,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Michael L",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Gvardiol",
+     "goals": 1
+    },
+    {
+     "name": "Ramsey",
+     "goals": 1
+    },
+    {
+     "name": "Stach",
+     "goals": 1
+    }
+   ],
+   "total": 7,
+   "blanks": 0,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Milan H",
+   "players": [
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "Hinshelwood",
+     "goals": 3
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Stach",
+     "goals": 1
+    }
+   ],
+   "total": 7,
+   "blanks": 1,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Neil D",
+   "players": [
+    {
+     "name": "Colwill",
+     "goals": 2
+    },
+    {
+     "name": "Hato",
+     "goals": 0
+    },
+    {
+     "name": "Joao Pedro",
+     "goals": 5
+    },
+    {
+     "name": "Reece James",
+     "goals": 0
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Sam B",
+   "players": [
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Mbeumo",
+     "goals": 5
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Semenyo",
+     "goals": 2
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Simon C",
+   "players": [
+    {
+     "name": "Dango Outtara",
+     "goals": 3
+    },
+    {
+     "name": "Daniel Munoz",
+     "goals": 0
+    },
+    {
+     "name": "Hinshelwood",
+     "goals": 3
+    },
+    {
+     "name": "Murphy",
+     "goals": 1
+    }
+   ],
+   "total": 7,
+   "blanks": 1,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Ted C",
+   "players": [
+    {
+     "name": "Ampadu",
+     "goals": 0
+    },
+    {
+     "name": "Damsgaard",
+     "goals": 0
+    },
+    {
+     "name": "Iwobi",
+     "goals": 1
+    },
+    {
+     "name": "Tavernier",
+     "goals": 6
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Tom C",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Saka",
+     "goals": 3
+    }
+   ],
+   "total": 7,
+   "blanks": 1,
+   "status": "in",
+   "rank": 60
+  },
+  {
+   "name": "Alan F",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Timber",
+     "goals": 1
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Caleb R",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Tzolis",
+     "goals": 1
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Chris Cowburn",
+   "players": [
+    {
+     "name": "Maddison",
+     "goals": 4
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Solanke",
+     "goals": 2
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    }
+   ],
+   "total": 6,
+   "blanks": 2,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Ian W",
+   "players": [
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Guehi",
+     "goals": 1
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "John P",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Dorgu",
+     "goals": 1
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Lawrence H",
+   "players": [
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Mark B",
+   "players": [
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "Gravenberch",
+     "goals": 0
+    },
+    {
+     "name": "Hinshelwood",
+     "goals": 3
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    }
+   ],
+   "total": 6,
+   "blanks": 2,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Mark Davies",
+   "players": [
+    {
+     "name": "Burn",
+     "goals": 0
+    },
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Matty A",
+   "players": [
+    {
+     "name": "Caicedo",
+     "goals": 1
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Palestra",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Michal B",
+   "players": [
+    {
+     "name": "Caicedo",
+     "goals": 1
+    },
+    {
+     "name": "Diallo",
+     "goals": 0
+    },
+    {
+     "name": "Enzo Fernandez",
+     "goals": 3
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Richard B",
+   "players": [
+    {
+     "name": "Guehi",
+     "goals": 1
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Ryan L",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 6,
+   "blanks": 2,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Sam S",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Xhaka",
+     "goals": 0
+    }
+   ],
+   "total": 6,
+   "blanks": 2,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Shaun C",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Stach",
+     "goals": 1
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Tom DB",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Semenyo",
+     "goals": 2
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Tom N",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Gvardiol",
+     "goals": 1
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 77
+  },
+  {
+   "name": "Ben Carson",
+   "players": [
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Charlie H",
+   "players": [
+    {
+     "name": "Cunha",
+     "goals": 3
+    },
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Eli J",
+   "players": [
+    {
+     "name": "Cherki",
+     "goals": 5
+    },
+    {
+     "name": "Garner",
+     "goals": 0
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 3,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Ethan J",
+   "players": [
+    {
+     "name": "Kerkez",
+     "goals": 0
+    },
+    {
+     "name": "Rayan",
+     "goals": 1
+    },
+    {
+     "name": "Schade",
+     "goals": 4
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Jack M",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Rio Ngumoha",
+     "goals": 1
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Jack W",
+   "players": [
+    {
+     "name": "Brobbey",
+     "goals": 3
+    },
+    {
+     "name": "Daniel Munoz",
+     "goals": 0
+    },
+    {
+     "name": "Dorgu",
+     "goals": 1
+    },
+    {
+     "name": "Rayan",
+     "goals": 1
+    }
+   ],
+   "total": 5,
+   "blanks": 1,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "James E",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Luke E",
+   "players": [
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Soucek",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Mark F",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Nick B",
+   "players": [
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "Rayan",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Van Hecke",
+     "goals": 2
+    }
+   ],
+   "total": 5,
+   "blanks": 1,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Olly H",
+   "players": [
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Ramsey",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Oscar D",
+   "players": [
+    {
+     "name": "Burn",
+     "goals": 0
+    },
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Gibbs-White",
+     "goals": 3
+    },
+    {
+     "name": "Guehi",
+     "goals": 1
+    }
+   ],
+   "total": 5,
+   "blanks": 1,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Pyle",
+   "players": [
+    {
+     "name": "Mac Allister",
+     "goals": 1
+    },
+    {
+     "name": "Smith-Rowe",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Thiaw",
+     "goals": 1
+    }
+   ],
+   "total": 5,
+   "blanks": 1,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Steve D",
+   "players": [
+    {
+     "name": "Emersonn",
+     "goals": 3
+    },
+    {
+     "name": "Gallagher",
+     "goals": 1
+    },
+    {
+     "name": "Khalaili",
+     "goals": 1
+    },
+    {
+     "name": "Mainoo",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 1,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Will Phillips",
+   "players": [
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Reece James",
+     "goals": 0
+    },
+    {
+     "name": "Sesko",
+     "goals": 1
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 5,
+   "blanks": 1,
+   "status": "in",
+   "rank": 93
+  },
+  {
+   "name": "Anna Davies",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Matty Cash",
+     "goals": 0
+    },
+    {
+     "name": "Rayan",
+     "goals": 1
+    },
+    {
+     "name": "Richarlison",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Archie R",
+   "players": [
+    {
+     "name": "Iwobi",
+     "goals": 1
+    },
+    {
+     "name": "McNeil",
+     "goals": 0
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Bobby C",
+   "players": [
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Tel",
+     "goals": 1
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Bruno",
+   "players": [
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Stach",
+     "goals": 1
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Conor B",
+   "players": [
+    {
+     "name": "Dango Outtara",
+     "goals": 3
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Stach",
+     "goals": 1
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Eliza R",
+   "players": [
+    {
+     "name": "Alex Scott",
+     "goals": 1
+    },
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Maguire",
+     "goals": 0
+    },
+    {
+     "name": "McNeil",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Felix R",
+   "players": [
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Tzolis",
+     "goals": 1
+    },
+    {
+     "name": "Van Hecke",
+     "goals": 2
+    },
+    {
+     "name": "Wharton",
+     "goals": 1
+    }
+   ],
+   "total": 4,
+   "blanks": 1,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Jamie S",
+   "players": [
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Tzolis",
+     "goals": 1
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Johnny P",
+   "players": [
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Ismaïla Sarr",
+     "goals": 0
+    },
+    {
+     "name": "Maddison",
+     "goals": 4
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 3,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Jon W",
+   "players": [
+    {
+     "name": "Gakpo",
+     "goals": 3
+    },
+    {
+     "name": "Guehi",
+     "goals": 1
+    },
+    {
+     "name": "Haji Wright",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Josh L",
+   "players": [
+    {
+     "name": "Cunha",
+     "goals": 3
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Tarkowski",
+     "goals": 1
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Mike S",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 1
+    },
+    {
+     "name": "Hudson-Odoi",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Miles W",
+   "players": [
+    {
+     "name": "Buendia",
+     "goals": 1
+    },
+    {
+     "name": "Colwill",
+     "goals": 2
+    },
+    {
+     "name": "Ismaïla Sarr",
+     "goals": 0
+    },
+    {
+     "name": "Tielemans",
+     "goals": 1
+    }
+   ],
+   "total": 4,
+   "blanks": 1,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Ralph S",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 1
+    },
+    {
+     "name": "Dowman",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Ryan B",
+   "players": [
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Tom D",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "Hackney",
+     "goals": 0
+    },
+    {
+     "name": "Rohl",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Tom O",
+   "players": [
+    {
+     "name": "Caicedo",
+     "goals": 1
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Tony P",
+   "players": [
+    {
+     "name": "Eze",
+     "goals": 2
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Tony W",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Sesko",
+     "goals": 1
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Zenon",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Rodon",
+     "goals": 0
+    },
+    {
+     "name": "Timber",
+     "goals": 1
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 108
+  },
+  {
+   "name": "Amy F",
+   "players": [
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Ruben Dias",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Woltemade",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 3,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Charlie P",
+   "players": [
+    {
+     "name": "Daniel Munoz",
+     "goals": 0
+    },
+    {
+     "name": "Guehi",
+     "goals": 1
+    },
+    {
+     "name": "Semenyo",
+     "goals": 2
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Dan F",
+   "players": [
+    {
+     "name": "Archie Gray",
+     "goals": 1
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    },
+    {
+     "name": "Van Hecke",
+     "goals": 2
+    },
+    {
+     "name": "Xavi Simons",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Dylan Davies",
+   "players": [
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Tielemans",
+     "goals": 1
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Joe F",
+   "players": [
+    {
+     "name": "Buendia",
+     "goals": 1
+    },
+    {
+     "name": "Burn",
+     "goals": 0
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Josh O",
+   "players": [
+    {
+     "name": "Araujo",
+     "goals": 0
+    },
+    {
+     "name": "Estevao",
+     "goals": 2
+    },
+    {
+     "name": "Foden",
+     "goals": 1
+    },
+    {
+     "name": "Palestra",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Leo M",
+   "players": [
+    {
+     "name": "Mac Allister",
+     "goals": 1
+    },
+    {
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Lewis A",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Thiaw",
+     "goals": 1
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Nick D",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Iwobi",
+     "goals": 1
+    },
+    {
+     "name": "Savio",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Scott B",
+   "players": [
+    {
+     "name": "Frimpong",
+     "goals": 0
+    },
+    {
+     "name": "Gravenberch",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 3,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Tom B",
+   "players": [
+    {
+     "name": "Andrey Santos",
+     "goals": 0
+    },
+    {
+     "name": "Cunha",
+     "goals": 3
+    },
+    {
+     "name": "Mount",
+     "goals": 0
+    },
+    {
+     "name": "Yoro",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 3,
+   "status": "in",
+   "rank": 128
+  },
+  {
+   "name": "Ben G",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    },
+    {
+     "name": "Welbeck",
+     "goals": 0
+    }
+   ],
+   "total": 2,
+   "blanks": 3,
+   "status": "in",
+   "rank": 139
+  },
+  {
+   "name": "Charlie Davies",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 1
+    },
+    {
+     "name": "Mac Allister",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Reece James",
+     "goals": 0
+    }
+   ],
+   "total": 2,
+   "blanks": 2,
+   "status": "in",
+   "rank": 139
+  },
+  {
+   "name": "Cian P",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 1
+    },
+    {
+     "name": "Garner",
+     "goals": 0
+    },
+    {
+     "name": "Iwobi",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 2,
+   "blanks": 2,
+   "status": "in",
+   "rank": 139
+  },
+  {
+   "name": "James B",
+   "players": [
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    },
+    {
+     "name": "Van De Ven",
+     "goals": 0
+    }
+   ],
+   "total": 2,
+   "blanks": 3,
+   "status": "in",
+   "rank": 139
+  },
+  {
+   "name": "Phil J",
+   "players": [
+    {
+     "name": "Dorgu",
+     "goals": 1
+    },
+    {
+     "name": "Hudson-Odoi",
+     "goals": 0
+    },
+    {
+     "name": "Rayan",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 2,
+   "blanks": 2,
+   "status": "in",
+   "rank": 139
+  },
+  {
+   "name": "Rob M",
+   "players": [
+    {
+     "name": "Buendia",
+     "goals": 1
+    },
+    {
+     "name": "Gravenberch",
+     "goals": 0
+    },
+    {
+     "name": "Osula",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 2,
+   "blanks": 2,
+   "status": "in",
+   "rank": 139
+  },
+  {
+   "name": "Tony F",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 1
+    },
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 2,
+   "blanks": 2,
+   "status": "in",
+   "rank": 139
+  },
+  {
+   "name": "Eddie D",
+   "players": [
+    {
+     "name": "Andrey Santos",
+     "goals": 0
+    },
+    {
+     "name": "Doku",
+     "goals": 1
+    },
+    {
+     "name": "Gravenberch",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 1,
+   "blanks": 3,
+   "status": "in",
+   "rank": 146
+  },
+  {
+   "name": "Warren C",
+   "players": [
+    {
+     "name": "Gvardiol",
+     "goals": 1
+    },
+    {
+     "name": "Maguire",
+     "goals": 0
+    },
+    {
+     "name": "Van De Ven",
+     "goals": 0
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 1,
+   "blanks": 3,
+   "status": "in",
+   "rank": 146
+  },
+  {
+   "name": "Ashton G",
+   "players": [
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    },
+    {
+     "name": "Van De Ven",
+     "goals": 0
+    }
+   ],
+   "total": 0,
+   "blanks": 4,
+   "status": "in",
+   "rank": 148
+  }
+ ],
+ "players": [
+  {
+   "name": "Calvert-Lewin",
+   "goals": 9,
+   "picked": 1
+  },
+  {
+   "name": "Barnes",
+   "goals": 8,
+   "picked": 6
+  },
+  {
+   "name": "Bruno Fernandes",
+   "goals": 7,
+   "picked": 4
+  },
+  {
+   "name": "McBurnie",
+   "goals": 7,
+   "picked": 3
+  },
+  {
+   "name": "Barry",
+   "goals": 7,
+   "picked": 1
+  },
+  {
+   "name": "Isak",
+   "goals": 7,
+   "picked": 1
+  },
+  {
+   "name": "Rogers",
+   "goals": 6,
+   "picked": 12
+  },
+  {
+   "name": "Evanilson",
+   "goals": 6,
+   "picked": 7
+  },
+  {
+   "name": "Havertz",
+   "goals": 6,
+   "picked": 5
+  },
+  {
+   "name": "Tavernier",
+   "goals": 6,
+   "picked": 5
+  },
+  {
+   "name": "Cherki",
+   "goals": 5,
+   "picked": 8
+  },
+  {
+   "name": "Odegaard",
+   "goals": 5,
+   "picked": 4
+  },
+  {
+   "name": "Mbeumo",
+   "goals": 5,
+   "picked": 3
+  },
+  {
+   "name": "Joao Pedro",
+   "goals": 5,
+   "picked": 2
+  },
+  {
+   "name": "Lewis-Potter",
+   "goals": 5,
+   "picked": 1
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "goals": 4,
+   "picked": 10
+  },
+  {
+   "name": "Maddison",
+   "goals": 4,
+   "picked": 6
+  },
+  {
+   "name": "D Gomez",
+   "goals": 4,
+   "picked": 3
+  },
+  {
+   "name": "Palmer",
+   "goals": 4,
+   "picked": 3
+  },
+  {
+   "name": "Rudoni",
+   "goals": 4,
+   "picked": 3
+  },
+  {
+   "name": "Okafor",
+   "goals": 4,
+   "picked": 2
+  },
+  {
+   "name": "Schade",
+   "goals": 4,
+   "picked": 1
+  },
+  {
+   "name": "Szoboszlai",
+   "goals": 3,
+   "picked": 39
+  },
+  {
+   "name": "Bruno G",
+   "goals": 3,
+   "picked": 19
+  },
+  {
+   "name": "Enzo Le Fee",
+   "goals": 3,
+   "picked": 6
+  },
+  {
+   "name": "Wirtz",
+   "goals": 3,
+   "picked": 6
+  },
+  {
+   "name": "Cunha",
+   "goals": 3,
+   "picked": 5
+  },
+  {
+   "name": "Saka",
+   "goals": 3,
+   "picked": 5
+  },
+  {
+   "name": "Dango Outtara",
+   "goals": 3,
+   "picked": 3
+  },
+  {
+   "name": "Hinshelwood",
+   "goals": 3,
+   "picked": 3
+  },
+  {
+   "name": "Gibbs-White",
+   "goals": 3,
+   "picked": 2
+  },
+  {
+   "name": "Isidor",
+   "goals": 3,
+   "picked": 2
+  },
+  {
+   "name": "Neto",
+   "goals": 3,
+   "picked": 2
+  },
+  {
+   "name": "Brobbey",
+   "goals": 3,
+   "picked": 1
+  },
+  {
+   "name": "Emersonn",
+   "goals": 3,
+   "picked": 1
+  },
+  {
+   "name": "Enzo Fernandez",
+   "goals": 3,
+   "picked": 1
+  },
+  {
+   "name": "Gakpo",
+   "goals": 3,
+   "picked": 1
+  },
+  {
+   "name": "Kluivert",
+   "goals": 3,
+   "picked": 1
+  },
+  {
+   "name": "Gabriel M",
+   "goals": 2,
+   "picked": 30
+  },
+  {
+   "name": "McGinn",
+   "goals": 2,
+   "picked": 22
+  },
+  {
+   "name": "Eze",
+   "goals": 2,
+   "picked": 11
+  },
+  {
+   "name": "Estevao",
+   "goals": 2,
+   "picked": 4
+  },
+  {
+   "name": "Semenyo",
+   "goals": 2,
+   "picked": 3
+  },
+  {
+   "name": "Van Hecke",
+   "goals": 2,
+   "picked": 3
+  },
+  {
+   "name": "Colwill",
+   "goals": 2,
+   "picked": 2
+  },
+  {
+   "name": "Madueke",
+   "goals": 2,
+   "picked": 2
+  },
+  {
+   "name": "Anthony",
+   "goals": 2,
+   "picked": 1
+  },
+  {
+   "name": "Awoniyi",
+   "goals": 2,
+   "picked": 1
+  },
+  {
+   "name": "Callum Wilson",
+   "goals": 2,
+   "picked": 1
+  },
+  {
+   "name": "Igor Jesus",
+   "goals": 2,
+   "picked": 1
+  },
+  {
+   "name": "João Gomes",
+   "goals": 2,
+   "picked": 1
+  },
+  {
+   "name": "Solanke",
+   "goals": 2,
+   "picked": 1
+  },
+  {
+   "name": "Thomas-Asante",
+   "goals": 2,
+   "picked": 1
+  },
+  {
+   "name": "Calafiori",
+   "goals": 1,
+   "picked": 7
+  },
+  {
+   "name": "Doku",
+   "goals": 1,
+   "picked": 7
+  },
+  {
+   "name": "Tielemans",
+   "goals": 1,
+   "picked": 7
+  },
+  {
+   "name": "Buendia",
+   "goals": 1,
+   "picked": 6
+  },
+  {
+   "name": "Caicedo",
+   "goals": 1,
+   "picked": 6
+  },
+  {
+   "name": "Elliot Anderson",
+   "goals": 1,
+   "picked": 6
+  },
+  {
+   "name": "Guehi",
+   "goals": 1,
+   "picked": 5
+  },
+  {
+   "name": "Iwobi",
+   "goals": 1,
+   "picked": 5
+  },
+  {
+   "name": "Rayan",
+   "goals": 1,
+   "picked": 5
+  },
+  {
+   "name": "Stach",
+   "goals": 1,
+   "picked": 5
+  },
+  {
+   "name": "Dorgu",
+   "goals": 1,
+   "picked": 4
+  },
+  {
+   "name": "Foden",
+   "goals": 1,
+   "picked": 4
+  },
+  {
+   "name": "Tzolis",
+   "goals": 1,
+   "picked": 4
+  },
+  {
+   "name": "Gvardiol",
+   "goals": 1,
+   "picked": 3
+  },
+  {
+   "name": "Mac Allister",
+   "goals": 1,
+   "picked": 3
+  },
+  {
+   "name": "Ramsey",
+   "goals": 1,
+   "picked": 3
+  },
+  {
+   "name": "Ndiaye",
+   "goals": 1,
+   "picked": 2
+  },
+  {
+   "name": "Sesko",
+   "goals": 1,
+   "picked": 2
+  },
+  {
+   "name": "Tel",
+   "goals": 1,
+   "picked": 2
+  },
+  {
+   "name": "Thiaw",
+   "goals": 1,
+   "picked": 2
+  },
+  {
+   "name": "Timber",
+   "goals": 1,
+   "picked": 2
+  },
+  {
+   "name": "Alex Scott",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Archie Gray",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Gallagher",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Khalaili",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Murphy",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Osula",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Rio Ngumoha",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Sessegnon",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Shaw",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Simms",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Tarkowski",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Wharton",
+   "goals": 1,
+   "picked": 1
+  },
+  {
+   "name": "Rice",
+   "goals": 0,
+   "picked": 49
+  },
+  {
+   "name": "Van Dijk",
+   "goals": 0,
+   "picked": 30
+  },
+  {
+   "name": "O'Reilly",
+   "goals": 0,
+   "picked": 19
+  },
+  {
+   "name": "Mateus Fernandes",
+   "goals": 0,
+   "picked": 10
+  },
+  {
+   "name": "Harry Wilson",
+   "goals": 0,
+   "picked": 9
+  },
+  {
+   "name": "Porro",
+   "goals": 0,
+   "picked": 9
+  },
+  {
+   "name": "Tonali",
+   "goals": 0,
+   "picked": 7
+  },
+  {
+   "name": "Reece James",
+   "goals": 0,
+   "picked": 6
+  },
+  {
+   "name": "Welbeck",
+   "goals": 0,
+   "picked": 6
+  },
+  {
+   "name": "Maguire",
+   "goals": 0,
+   "picked": 5
+  },
+  {
+   "name": "Van De Ven",
+   "goals": 0,
+   "picked": 5
+  },
+  {
+   "name": "Daniel Munoz",
+   "goals": 0,
+   "picked": 4
+  },
+  {
+   "name": "Gravenberch",
+   "goals": 0,
+   "picked": 4
+  },
+  {
+   "name": "Burn",
+   "goals": 0,
+   "picked": 3
+  },
+  {
+   "name": "Hudson-Odoi",
+   "goals": 0,
+   "picked": 3
+  },
+  {
+   "name": "Ismaïla Sarr",
+   "goals": 0,
+   "picked": 3
+  },
+  {
+   "name": "Merino",
+   "goals": 0,
+   "picked": 3
+  },
+  {
+   "name": "Andrey Santos",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "Diallo",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "Garner",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "Hackney",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "Matty Cash",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "McNeil",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "Palestra",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "Xhaka",
+   "goals": 0,
+   "picked": 2
+  },
+  {
+   "name": "Ampadu",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Araujo",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Beto",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Brennan Johnson",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Damsgaard",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Dowman",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Fatawu",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Frimpong",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Guessand",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Haji Wright",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Hato",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Kerkez",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Mainoo",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Mount",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Quenda",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Richarlison",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Rodon",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Rohl",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Ruben Dias",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Savio",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Smith-Rowe",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Soucek",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Tanaka",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Woltemade",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Xavi Simons",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Yoro",
+   "goals": 0,
+   "picked": 1
+  },
+  {
+   "name": "Zubimendi",
+   "goals": 0,
+   "picked": 1
+  }
+ ]
+}
