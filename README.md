@@ -1,2 +1,2 @@
-# fbbj
-Football Blackjack Updates
+# FOOTBALL BLACKJACK
+Gameweek Updates
