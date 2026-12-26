@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:49",
+ "updated": "2026-12-26T23:48",
  "entries": [
   {
    "name": "James W",
@@ -94,6 +94,31 @@
     },
     {
      "name": "Shaw",
+     "goals": 1
+    }
+   ],
+   "total": 14,
+   "blanks": 0,
+   "status": "in",
+   "rank": 4
+  },
+  {
+   "name": "Chris Bate",
+   "players": [
+    {
+     "name": "Maddison",
+     "goals": 5
+    },
+    {
+     "name": "Odegaard",
+     "goals": 5
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Tielemans",
      "goals": 1
     }
    ],
@@ -203,31 +228,6 @@
    "rank": 4
   },
   {
-   "name": "Chris Bate",
-   "players": [
-    {
-     "name": "Maddison",
-     "goals": 4
-    },
-    {
-     "name": "Odegaard",
-     "goals": 5
-    },
-    {
-     "name": "Szoboszlai",
-     "goals": 3
-    },
-    {
-     "name": "Tielemans",
-     "goals": 1
-    }
-   ],
-   "total": 13,
-   "blanks": 0,
-   "status": "in",
-   "rank": 9
-  },
-  {
    "name": "Dom P",
    "players": [
     {
@@ -250,7 +250,7 @@
    "total": 13,
    "blanks": 1,
    "status": "in",
-   "rank": 9
+   "rank": 10
   },
   {
    "name": "Isaac J",
@@ -275,7 +275,7 @@
    "total": 13,
    "blanks": 2,
    "status": "in",
-   "rank": 9
+   "rank": 10
   },
   {
    "name": "James R",
@@ -300,7 +300,32 @@
    "total": 13,
    "blanks": 1,
    "status": "in",
-   "rank": 9
+   "rank": 10
+  },
+  {
+   "name": "Phil B",
+   "players": [
+    {
+     "name": "Barnes",
+     "goals": 8
+    },
+    {
+     "name": "Fatawu",
+     "goals": 0
+    },
+    {
+     "name": "Maddison",
+     "goals": 5
+    },
+    {
+     "name": "Maguire",
+     "goals": 0
+    }
+   ],
+   "total": 13,
+   "blanks": 2,
+   "status": "in",
+   "rank": 10
   },
   {
    "name": "Tucker",
@@ -325,7 +350,7 @@
    "total": 13,
    "blanks": 1,
    "status": "in",
-   "rank": 9
+   "rank": 10
   },
   {
    "name": "Will Page",
@@ -350,7 +375,7 @@
    "total": 13,
    "blanks": 0,
    "status": "in",
-   "rank": 9
+   "rank": 10
   },
   {
    "name": "Finnegan",
@@ -375,7 +400,7 @@
    "total": 12,
    "blanks": 0,
    "status": "in",
-   "rank": 15
+   "rank": 16
   },
   {
    "name": "Joe C",
@@ -400,7 +425,7 @@
    "total": 12,
    "blanks": 1,
    "status": "in",
-   "rank": 15
+   "rank": 16
   },
   {
    "name": "Matt J",
@@ -425,7 +450,7 @@
    "total": 12,
    "blanks": 1,
    "status": "in",
-   "rank": 15
+   "rank": 16
   },
   {
    "name": "Paul S",
@@ -450,32 +475,7 @@
    "total": 12,
    "blanks": 0,
    "status": "in",
-   "rank": 15
-  },
-  {
-   "name": "Phil B",
-   "players": [
-    {
-     "name": "Barnes",
-     "goals": 8
-    },
-    {
-     "name": "Fatawu",
-     "goals": 0
-    },
-    {
-     "name": "Maddison",
-     "goals": 4
-    },
-    {
-     "name": "Maguire",
-     "goals": 0
-    }
-   ],
-   "total": 12,
-   "blanks": 2,
-   "status": "in",
-   "rank": 15
+   "rank": 16
   },
   {
    "name": "Steve Bate",
@@ -500,7 +500,7 @@
    "total": 12,
    "blanks": 1,
    "status": "in",
-   "rank": 15
+   "rank": 16
   },
   {
    "name": "David L",
@@ -628,6 +628,31 @@
    "rank": 21
   },
   {
+   "name": "Pete H",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Maddison",
+     "goals": 5
+    }
+   ],
+   "total": 11,
+   "blanks": 0,
+   "status": "in",
+   "rank": 21
+  },
+  {
    "name": "Sam J",
    "players": [
     {
@@ -675,7 +700,7 @@
    "total": 10,
    "blanks": 0,
    "status": "in",
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "Andrew B",
@@ -700,7 +725,7 @@
    "total": 10,
    "blanks": 2,
    "status": "in",
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "Billy B",
@@ -725,7 +750,32 @@
    "total": 10,
    "blanks": 1,
    "status": "in",
-   "rank": 27
+   "rank": 28
+  },
+  {
+   "name": "Bryan M",
+   "players": [
+    {
+     "name": "Caicedo",
+     "goals": 1
+    },
+    {
+     "name": "Foden",
+     "goals": 1
+    },
+    {
+     "name": "Maddison",
+     "goals": 5
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 10,
+   "blanks": 0,
+   "status": "in",
+   "rank": 28
   },
   {
    "name": "Judd S",
@@ -750,7 +800,7 @@
    "total": 10,
    "blanks": 2,
    "status": "in",
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "Loz J",
@@ -775,7 +825,7 @@
    "total": 10,
    "blanks": 1,
    "status": "in",
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "Matt H",
@@ -800,7 +850,7 @@
    "total": 10,
    "blanks": 1,
    "status": "in",
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "Neil A",
@@ -825,32 +875,7 @@
    "total": 10,
    "blanks": 1,
    "status": "in",
-   "rank": 27
-  },
-  {
-   "name": "Pete H",
-   "players": [
-    {
-     "name": "Bruno G",
-     "goals": 3
-    },
-    {
-     "name": "Elliot Anderson",
-     "goals": 1
-    },
-    {
-     "name": "Gabriel M",
-     "goals": 2
-    },
-    {
-     "name": "Maddison",
-     "goals": 4
-    }
-   ],
-   "total": 10,
-   "blanks": 0,
-   "status": "in",
-   "rank": 27
+   "rank": 28
   },
   {
    "name": "Sam Q",
@@ -875,7 +900,32 @@
    "total": 10,
    "blanks": 1,
    "status": "in",
-   "rank": 27
+   "rank": 28
+  },
+  {
+   "name": "Simon C",
+   "players": [
+    {
+     "name": "Dango Outtara",
+     "goals": 3
+    },
+    {
+     "name": "Daniel Munoz",
+     "goals": 0
+    },
+    {
+     "name": "Hinshelwood",
+     "goals": 5
+    },
+    {
+     "name": "Murphy",
+     "goals": 2
+    }
+   ],
+   "total": 10,
+   "blanks": 1,
+   "status": "in",
+   "rank": 28
   },
   {
    "name": "Adam C",
@@ -900,32 +950,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 36
-  },
-  {
-   "name": "Bryan M",
-   "players": [
-    {
-     "name": "Caicedo",
-     "goals": 1
-    },
-    {
-     "name": "Foden",
-     "goals": 1
-    },
-    {
-     "name": "Maddison",
-     "goals": 4
-    },
-    {
-     "name": "Szoboszlai",
-     "goals": 3
-    }
-   ],
-   "total": 9,
-   "blanks": 0,
-   "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Dan D",
@@ -950,7 +975,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Eddie O",
@@ -975,7 +1000,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Gary G",
@@ -1000,7 +1025,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Harry C",
@@ -1025,7 +1050,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Jack H",
@@ -1050,7 +1075,32 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 36
+   "rank": 38
+  },
+  {
+   "name": "Kieron D",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 2
+    },
+    {
+     "name": "Gabriel M",
+     "goals": 2
+    },
+    {
+     "name": "Joao Pedro",
+     "goals": 5
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    }
+   ],
+   "total": 9,
+   "blanks": 1,
+   "status": "in",
+   "rank": 38
   },
   {
    "name": "Kyle P",
@@ -1075,7 +1125,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Max H",
@@ -1100,7 +1150,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Michael K",
@@ -1125,7 +1175,32 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 36
+   "rank": 38
+  },
+  {
+   "name": "Milan H",
+   "players": [
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "Hinshelwood",
+     "goals": 5
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    },
+    {
+     "name": "Stach",
+     "goals": 1
+    }
+   ],
+   "total": 9,
+   "blanks": 1,
+   "status": "in",
+   "rank": 38
   },
   {
    "name": "Towse",
@@ -1150,7 +1225,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 36
+   "rank": 38
   },
   {
    "name": "Adam T",
@@ -1175,7 +1250,7 @@
    "total": 8,
    "blanks": 2,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Alfie H",
@@ -1200,7 +1275,7 @@
    "total": 8,
    "blanks": 1,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Ben Collins",
@@ -1225,7 +1300,7 @@
    "total": 8,
    "blanks": 1,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Billy L",
@@ -1250,7 +1325,7 @@
    "total": 8,
    "blanks": 1,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Craig L",
@@ -1275,7 +1350,7 @@
    "total": 8,
    "blanks": 2,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "David C",
@@ -1300,7 +1375,7 @@
    "total": 8,
    "blanks": 1,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Harry G",
@@ -1325,7 +1400,7 @@
    "total": 8,
    "blanks": 0,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Jai G",
@@ -1350,7 +1425,7 @@
    "total": 8,
    "blanks": 1,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Jonny A",
@@ -1375,32 +1450,7 @@
    "total": 8,
    "blanks": 1,
    "status": "in",
-   "rank": 47
-  },
-  {
-   "name": "Kieron D",
-   "players": [
-    {
-     "name": "Doku",
-     "goals": 1
-    },
-    {
-     "name": "Gabriel M",
-     "goals": 2
-    },
-    {
-     "name": "Joao Pedro",
-     "goals": 5
-    },
-    {
-     "name": "Mateus Fernandes",
-     "goals": 0
-    }
-   ],
-   "total": 8,
-   "blanks": 1,
-   "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Kyle E",
@@ -1425,7 +1475,32 @@
    "total": 8,
    "blanks": 2,
    "status": "in",
-   "rank": 47
+   "rank": 50
+  },
+  {
+   "name": "Mark B",
+   "players": [
+    {
+     "name": "Enzo Le Fee",
+     "goals": 3
+    },
+    {
+     "name": "Gravenberch",
+     "goals": 0
+    },
+    {
+     "name": "Hinshelwood",
+     "goals": 5
+    },
+    {
+     "name": "Mateus Fernandes",
+     "goals": 0
+    }
+   ],
+   "total": 8,
+   "blanks": 2,
+   "status": "in",
+   "rank": 50
   },
   {
    "name": "Matt W",
@@ -1450,7 +1525,7 @@
    "total": 8,
    "blanks": 1,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Steve F",
@@ -1475,7 +1550,7 @@
    "total": 8,
    "blanks": 2,
    "status": "in",
-   "rank": 47
+   "rank": 50
   },
   {
    "name": "Aaron J",
@@ -1500,7 +1575,7 @@
    "total": 7,
    "blanks": 2,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Ann P",
@@ -1525,7 +1600,7 @@
    "total": 7,
    "blanks": 1,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Archie L",
@@ -1550,7 +1625,7 @@
    "total": 7,
    "blanks": 2,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Callum L",
@@ -1575,7 +1650,32 @@
    "total": 7,
    "blanks": 2,
    "status": "in",
-   "rank": 60
+   "rank": 63
+  },
+  {
+   "name": "Chris Cowburn",
+   "players": [
+    {
+     "name": "Maddison",
+     "goals": 5
+    },
+    {
+     "name": "Porro",
+     "goals": 0
+    },
+    {
+     "name": "Solanke",
+     "goals": 2
+    },
+    {
+     "name": "Tonali",
+     "goals": 0
+    }
+   ],
+   "total": 7,
+   "blanks": 2,
+   "status": "in",
+   "rank": 63
   },
   {
    "name": "Coyle",
@@ -1600,7 +1700,7 @@
    "total": 7,
    "blanks": 1,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "George P",
@@ -1625,7 +1725,7 @@
    "total": 7,
    "blanks": 1,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Henry S",
@@ -1650,7 +1750,7 @@
    "total": 7,
    "blanks": 2,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Jack Q",
@@ -1675,7 +1775,7 @@
    "total": 7,
    "blanks": 3,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Mark Davis",
@@ -1700,7 +1800,7 @@
    "total": 7,
    "blanks": 3,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Mark Doyle",
@@ -1725,7 +1825,7 @@
    "total": 7,
    "blanks": 1,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Michael L",
@@ -1750,32 +1850,7 @@
    "total": 7,
    "blanks": 0,
    "status": "in",
-   "rank": 60
-  },
-  {
-   "name": "Milan H",
-   "players": [
-    {
-     "name": "Enzo Le Fee",
-     "goals": 3
-    },
-    {
-     "name": "Hinshelwood",
-     "goals": 3
-    },
-    {
-     "name": "Mateus Fernandes",
-     "goals": 0
-    },
-    {
-     "name": "Stach",
-     "goals": 1
-    }
-   ],
-   "total": 7,
-   "blanks": 1,
-   "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Neil D",
@@ -1800,7 +1875,7 @@
    "total": 7,
    "blanks": 2,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Sam B",
@@ -1825,32 +1900,7 @@
    "total": 7,
    "blanks": 2,
    "status": "in",
-   "rank": 60
-  },
-  {
-   "name": "Simon C",
-   "players": [
-    {
-     "name": "Dango Outtara",
-     "goals": 3
-    },
-    {
-     "name": "Daniel Munoz",
-     "goals": 0
-    },
-    {
-     "name": "Hinshelwood",
-     "goals": 3
-    },
-    {
-     "name": "Murphy",
-     "goals": 1
-    }
-   ],
-   "total": 7,
-   "blanks": 1,
-   "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Ted C",
@@ -1875,7 +1925,7 @@
    "total": 7,
    "blanks": 2,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Tom C",
@@ -1900,7 +1950,7 @@
    "total": 7,
    "blanks": 1,
    "status": "in",
-   "rank": 60
+   "rank": 63
   },
   {
    "name": "Alan F",
@@ -1925,7 +1975,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Caleb R",
@@ -1950,32 +2000,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
-  },
-  {
-   "name": "Chris Cowburn",
-   "players": [
-    {
-     "name": "Maddison",
-     "goals": 4
-    },
-    {
-     "name": "Porro",
-     "goals": 0
-    },
-    {
-     "name": "Solanke",
-     "goals": 2
-    },
-    {
-     "name": "Tonali",
-     "goals": 0
-    }
-   ],
-   "total": 6,
-   "blanks": 2,
-   "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Ian W",
@@ -2000,7 +2025,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "John P",
@@ -2025,7 +2050,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Lawrence H",
@@ -2050,32 +2075,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
-  },
-  {
-   "name": "Mark B",
-   "players": [
-    {
-     "name": "Enzo Le Fee",
-     "goals": 3
-    },
-    {
-     "name": "Gravenberch",
-     "goals": 0
-    },
-    {
-     "name": "Hinshelwood",
-     "goals": 3
-    },
-    {
-     "name": "Mateus Fernandes",
-     "goals": 0
-    }
-   ],
-   "total": 6,
-   "blanks": 2,
-   "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Mark Davies",
@@ -2100,7 +2100,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Matty A",
@@ -2125,7 +2125,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Michal B",
@@ -2150,7 +2150,32 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
+  },
+  {
+   "name": "Pyle",
+   "players": [
+    {
+     "name": "Mac Allister",
+     "goals": 2
+    },
+    {
+     "name": "Smith-Rowe",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    },
+    {
+     "name": "Thiaw",
+     "goals": 1
+    }
+   ],
+   "total": 6,
+   "blanks": 1,
+   "status": "in",
+   "rank": 79
   },
   {
    "name": "Richard B",
@@ -2175,7 +2200,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Ryan L",
@@ -2200,7 +2225,7 @@
    "total": 6,
    "blanks": 2,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Sam S",
@@ -2225,7 +2250,7 @@
    "total": 6,
    "blanks": 2,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Shaun C",
@@ -2250,7 +2275,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Tom DB",
@@ -2275,7 +2300,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Tom N",
@@ -2300,7 +2325,7 @@
    "total": 6,
    "blanks": 1,
    "status": "in",
-   "rank": 77
+   "rank": 79
   },
   {
    "name": "Ben Carson",
@@ -2325,7 +2350,7 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Charlie H",
@@ -2350,7 +2375,7 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Eli J",
@@ -2375,7 +2400,7 @@
    "total": 5,
    "blanks": 3,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Ethan J",
@@ -2400,7 +2425,7 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Jack M",
@@ -2425,7 +2450,7 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Jack W",
@@ -2450,7 +2475,7 @@
    "total": 5,
    "blanks": 1,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "James E",
@@ -2475,7 +2500,32 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
+  },
+  {
+   "name": "Johnny P",
+   "players": [
+    {
+     "name": "Harry Wilson",
+     "goals": 0
+    },
+    {
+     "name": "Ismaïla Sarr",
+     "goals": 0
+    },
+    {
+     "name": "Maddison",
+     "goals": 5
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    }
+   ],
+   "total": 5,
+   "blanks": 3,
+   "status": "in",
+   "rank": 94
   },
   {
    "name": "Luke E",
@@ -2500,7 +2550,7 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Mark F",
@@ -2525,7 +2575,32 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
+  },
+  {
+   "name": "Mike S",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 2
+    },
+    {
+     "name": "Hudson-Odoi",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Szoboszlai",
+     "goals": 3
+    }
+   ],
+   "total": 5,
+   "blanks": 2,
+   "status": "in",
+   "rank": 94
   },
   {
    "name": "Nick B",
@@ -2550,7 +2625,7 @@
    "total": 5,
    "blanks": 1,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Olly H",
@@ -2575,7 +2650,7 @@
    "total": 5,
    "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Oscar D",
@@ -2600,32 +2675,32 @@
    "total": 5,
    "blanks": 1,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
-   "name": "Pyle",
+   "name": "Ralph S",
    "players": [
     {
-     "name": "Mac Allister",
-     "goals": 1
+     "name": "Doku",
+     "goals": 2
     },
     {
-     "name": "Smith-Rowe",
+     "name": "Dowman",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
      "goals": 0
     },
     {
      "name": "Szoboszlai",
      "goals": 3
-    },
-    {
-     "name": "Thiaw",
-     "goals": 1
     }
    ],
    "total": 5,
-   "blanks": 1,
+   "blanks": 2,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Steve D",
@@ -2650,7 +2725,7 @@
    "total": 5,
    "blanks": 1,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Will Phillips",
@@ -2675,7 +2750,7 @@
    "total": 5,
    "blanks": 1,
    "status": "in",
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "Anna Davies",
@@ -2700,7 +2775,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Archie R",
@@ -2725,7 +2800,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Bobby C",
@@ -2750,7 +2825,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Bruno",
@@ -2775,7 +2850,32 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
+  },
+  {
+   "name": "Charlie Davies",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 2
+    },
+    {
+     "name": "Mac Allister",
+     "goals": 2
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    },
+    {
+     "name": "Reece James",
+     "goals": 0
+    }
+   ],
+   "total": 4,
+   "blanks": 2,
+   "status": "in",
+   "rank": 111
   },
   {
    "name": "Conor B",
@@ -2800,7 +2900,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Eliza R",
@@ -2825,7 +2925,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Felix R",
@@ -2850,7 +2950,7 @@
    "total": 4,
    "blanks": 1,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Jamie S",
@@ -2875,32 +2975,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
-  },
-  {
-   "name": "Johnny P",
-   "players": [
-    {
-     "name": "Harry Wilson",
-     "goals": 0
-    },
-    {
-     "name": "Ismaïla Sarr",
-     "goals": 0
-    },
-    {
-     "name": "Maddison",
-     "goals": 4
-    },
-    {
-     "name": "O'Reilly",
-     "goals": 0
-    }
-   ],
-   "total": 4,
-   "blanks": 3,
-   "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Jon W",
@@ -2925,7 +3000,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Josh L",
@@ -2950,32 +3025,32 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
-   "name": "Mike S",
+   "name": "Leo M",
    "players": [
     {
-     "name": "Doku",
-     "goals": 1
+     "name": "Mac Allister",
+     "goals": 2
     },
     {
-     "name": "Hudson-Odoi",
+     "name": "McGinn",
+     "goals": 2
+    },
+    {
+     "name": "O'Reilly",
      "goals": 0
     },
     {
      "name": "Rice",
      "goals": 0
-    },
-    {
-     "name": "Szoboszlai",
-     "goals": 3
     }
    ],
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Miles W",
@@ -3000,32 +3075,7 @@
    "total": 4,
    "blanks": 1,
    "status": "in",
-   "rank": 108
-  },
-  {
-   "name": "Ralph S",
-   "players": [
-    {
-     "name": "Doku",
-     "goals": 1
-    },
-    {
-     "name": "Dowman",
-     "goals": 0
-    },
-    {
-     "name": "Rice",
-     "goals": 0
-    },
-    {
-     "name": "Szoboszlai",
-     "goals": 3
-    }
-   ],
-   "total": 4,
-   "blanks": 2,
-   "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Ryan B",
@@ -3050,7 +3100,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Tom D",
@@ -3075,7 +3125,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Tom O",
@@ -3100,7 +3150,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Tony P",
@@ -3125,7 +3175,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Tony W",
@@ -3150,7 +3200,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Zenon",
@@ -3175,7 +3225,7 @@
    "total": 4,
    "blanks": 2,
    "status": "in",
-   "rank": 108
+   "rank": 111
   },
   {
    "name": "Amy F",
@@ -3200,7 +3250,7 @@
    "total": 3,
    "blanks": 3,
    "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Charlie P",
@@ -3225,7 +3275,32 @@
    "total": 3,
    "blanks": 2,
    "status": "in",
-   "rank": 128
+   "rank": 130
+  },
+  {
+   "name": "Cian P",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 2
+    },
+    {
+     "name": "Garner",
+     "goals": 0
+    },
+    {
+     "name": "Iwobi",
+     "goals": 1
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 130
   },
   {
    "name": "Dan F",
@@ -3250,7 +3325,7 @@
    "total": 3,
    "blanks": 2,
    "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Dylan Davies",
@@ -3275,7 +3350,7 @@
    "total": 3,
    "blanks": 2,
    "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Joe F",
@@ -3300,7 +3375,7 @@
    "total": 3,
    "blanks": 2,
    "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Josh O",
@@ -3325,32 +3400,7 @@
    "total": 3,
    "blanks": 2,
    "status": "in",
-   "rank": 128
-  },
-  {
-   "name": "Leo M",
-   "players": [
-    {
-     "name": "Mac Allister",
-     "goals": 1
-    },
-    {
-     "name": "McGinn",
-     "goals": 2
-    },
-    {
-     "name": "O'Reilly",
-     "goals": 0
-    },
-    {
-     "name": "Rice",
-     "goals": 0
-    }
-   ],
-   "total": 3,
-   "blanks": 2,
-   "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Lewis A",
@@ -3375,7 +3425,7 @@
    "total": 3,
    "blanks": 2,
    "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Nick D",
@@ -3400,7 +3450,7 @@
    "total": 3,
    "blanks": 2,
    "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Scott B",
@@ -3425,7 +3475,7 @@
    "total": 3,
    "blanks": 3,
    "status": "in",
-   "rank": 128
+   "rank": 130
   },
   {
    "name": "Tom B",
@@ -3450,7 +3500,32 @@
    "total": 3,
    "blanks": 3,
    "status": "in",
-   "rank": 128
+   "rank": 130
+  },
+  {
+   "name": "Tony F",
+   "players": [
+    {
+     "name": "Doku",
+     "goals": 2
+    },
+    {
+     "name": "Elliot Anderson",
+     "goals": 1
+    },
+    {
+     "name": "O'Reilly",
+     "goals": 0
+    },
+    {
+     "name": "Rice",
+     "goals": 0
+    }
+   ],
+   "total": 3,
+   "blanks": 2,
+   "status": "in",
+   "rank": 130
   },
   {
    "name": "Ben G",
@@ -3475,47 +3550,22 @@
    "total": 2,
    "blanks": 3,
    "status": "in",
-   "rank": 139
+   "rank": 142
   },
   {
-   "name": "Charlie Davies",
+   "name": "Eddie D",
    "players": [
     {
-     "name": "Doku",
-     "goals": 1
-    },
-    {
-     "name": "Mac Allister",
-     "goals": 1
-    },
-    {
-     "name": "Rice",
+     "name": "Andrey Santos",
      "goals": 0
     },
-    {
-     "name": "Reece James",
-     "goals": 0
-    }
-   ],
-   "total": 2,
-   "blanks": 2,
-   "status": "in",
-   "rank": 139
-  },
-  {
-   "name": "Cian P",
-   "players": [
     {
      "name": "Doku",
-     "goals": 1
+     "goals": 2
     },
     {
-     "name": "Garner",
+     "name": "Gravenberch",
      "goals": 0
-    },
-    {
-     "name": "Iwobi",
-     "goals": 1
     },
     {
      "name": "Rice",
@@ -3523,9 +3573,9 @@
     }
    ],
    "total": 2,
-   "blanks": 2,
+   "blanks": 3,
    "status": "in",
-   "rank": 139
+   "rank": 142
   },
   {
    "name": "James B",
@@ -3550,7 +3600,7 @@
    "total": 2,
    "blanks": 3,
    "status": "in",
-   "rank": 139
+   "rank": 142
   },
   {
    "name": "Phil J",
@@ -3575,7 +3625,7 @@
    "total": 2,
    "blanks": 2,
    "status": "in",
-   "rank": 139
+   "rank": 142
   },
   {
    "name": "Rob M",
@@ -3600,57 +3650,7 @@
    "total": 2,
    "blanks": 2,
    "status": "in",
-   "rank": 139
-  },
-  {
-   "name": "Tony F",
-   "players": [
-    {
-     "name": "Doku",
-     "goals": 1
-    },
-    {
-     "name": "Elliot Anderson",
-     "goals": 1
-    },
-    {
-     "name": "O'Reilly",
-     "goals": 0
-    },
-    {
-     "name": "Rice",
-     "goals": 0
-    }
-   ],
-   "total": 2,
-   "blanks": 2,
-   "status": "in",
-   "rank": 139
-  },
-  {
-   "name": "Eddie D",
-   "players": [
-    {
-     "name": "Andrey Santos",
-     "goals": 0
-    },
-    {
-     "name": "Doku",
-     "goals": 1
-    },
-    {
-     "name": "Gravenberch",
-     "goals": 0
-    },
-    {
-     "name": "Rice",
-     "goals": 0
-    }
-   ],
-   "total": 1,
-   "blanks": 3,
-   "status": "in",
-   "rank": 146
+   "rank": 142
   },
   {
    "name": "Warren C",
@@ -3675,7 +3675,7 @@
    "total": 1,
    "blanks": 3,
    "status": "in",
-   "rank": 146
+   "rank": 147
   },
   {
    "name": "Ashton G",
@@ -3760,9 +3760,19 @@
    "picked": 8
   },
   {
+   "name": "Maddison",
+   "goals": 5,
+   "picked": 6
+  },
+  {
    "name": "Odegaard",
    "goals": 5,
    "picked": 4
+  },
+  {
+   "name": "Hinshelwood",
+   "goals": 5,
+   "picked": 3
   },
   {
    "name": "Mbeumo",
@@ -3783,11 +3793,6 @@
    "name": "Dewsbury-Hall",
    "goals": 4,
    "picked": 10
-  },
-  {
-   "name": "Maddison",
-   "goals": 4,
-   "picked": 6
   },
   {
    "name": "D Gomez",
@@ -3850,11 +3855,6 @@
    "picked": 3
   },
   {
-   "name": "Hinshelwood",
-   "goals": 3,
-   "picked": 3
-  },
-  {
    "name": "Gibbs-White",
    "goals": 3,
    "picked": 2
@@ -3910,9 +3910,19 @@
    "picked": 11
   },
   {
+   "name": "Doku",
+   "goals": 2,
+   "picked": 7
+  },
+  {
    "name": "Estevao",
    "goals": 2,
    "picked": 4
+  },
+  {
+   "name": "Mac Allister",
+   "goals": 2,
+   "picked": 3
   },
   {
    "name": "Semenyo",
@@ -3960,6 +3970,11 @@
    "picked": 1
   },
   {
+   "name": "Murphy",
+   "goals": 2,
+   "picked": 1
+  },
+  {
    "name": "Solanke",
    "goals": 2,
    "picked": 1
@@ -3971,11 +3986,6 @@
   },
   {
    "name": "Calafiori",
-   "goals": 1,
-   "picked": 7
-  },
-  {
-   "name": "Doku",
    "goals": 1,
    "picked": 7
   },
@@ -4040,11 +4050,6 @@
    "picked": 3
   },
   {
-   "name": "Mac Allister",
-   "goals": 1,
-   "picked": 3
-  },
-  {
    "name": "Ramsey",
    "goals": 1,
    "picked": 3
@@ -4091,11 +4096,6 @@
   },
   {
    "name": "Khalaili",
-   "goals": 1,
-   "picked": 1
-  },
-  {
-   "name": "Murphy",
    "goals": 1,
    "picked": 1
   },
