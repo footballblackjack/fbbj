@@ -11,10 +11,12 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
 header,main,footer{padding-inline:max(16px,calc(50vw - 520px))}
-header{background:var(--top);color:#fff;padding-block:28px 24px}
+header{position:relative;background:var(--top);color:#fff;padding-block:28px 24px}
 h1{font:800 clamp(44px,9vw,64px)/1 "Barlow Condensed",Impact,sans-serif;margin:0 0 16px}
 h1 svg{display:block;width:min(100%,380px);height:auto}
 header p{margin:0;max-width:60ch}
+#gw{position:absolute;top:12px;right:max(16px,calc(50vw - 520px));font-size:14px;font-weight:600;color:var(--sky)}
+@media(max-width:600px){header{padding-top:40px}}
 .counts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:20px 0 0;padding:0;list-style:none}
 .counts b{font:800 34px/1 "Barlow Condensed",sans-serif;color:var(--sky);margin-right:6px}
 .tools{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:20px 8px}
@@ -42,7 +44,7 @@ nav a[aria-current]{border-color:var(--sky);color:var(--sky)}nav a:focus-visible
 select,button{font:inherit;height:44px;border:2px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 14px}select{width:min(100%,320px)}button{font-weight:600;cursor:pointer}
 #v-my-team{padding-bottom:28px}#mine h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;font-size:44px;overflow-wrap:anywhere}#mine .sum{font-size:20px;margin:0 0 16px}
 #mine .bar{height:44px;margin:14px 0 20px}#mine table{width:100%;border-collapse:collapse;font-size:18px}#mine td{border-top:1px solid var(--line);padding:12px 0}#mine td:last-child{text-align:right;font:800 28px/1 "Barlow Condensed",sans-serif}#mine td small{display:block;font-size:14px;color:var(--soft)}#mine button{margin-top:20px}
-#sort{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}#sort button{padding:0 12px}#sort [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.seg button{padding:0 12px}#which{margin:8px 0 16px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line);margin-top:8px}footer p{max-width:65ch;margin:0 0 8px}#app{margin:0 0 20px}summary{font-weight:600;color:var(--ink);cursor:pointer;padding:10px 0}@media(display-mode:standalone){#app{display:none}}
 </style></head><body>
 <header><h1><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Football Blackjack" viewBox="0 0 424.01 113.26">
@@ -95,12 +97,13 @@ footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line
 <g clip-path="url(#clip-5)">
 <path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 406.191406 111.164062 L 387.375 87.84375 L 387.230469 87.84375 L 387.230469 111.164062 L 375.214844 111.164062 L 375.214844 60.515625 L 387.230469 60.515625 L 387.230469 81.121094 L 387.445312 81.121094 L 405.546875 60.515625 L 420.855469 60.515625 L 399.035156 83.839844 L 422.144531 111.164062 L 406.191406 111.164062 "/>
 </g>
-</svg></h1><p>Four Premier League players. Finish the season on exactly 21, with every one of them scoring. Go over and you’re bust.</p><ul class="counts" id="counts"></ul></header>
+</svg></h1><p>Four Premier League players. Finish the season on exactly 21, with every one of them scoring. Go over and you’re bust.</p><ul class="counts" id="counts"></ul><span id="gw"></span></header>
 <nav><a href="#my-team">My team</a><a href="#leaderboard">Leaderboard</a><a href="#goals-by-player">Goals by player</a></nav>
 <main><section id="v-my-team"><div id="pick"><h3>Find your team</h3><p>Choose your name and this device will remember it.</p><select id="me" aria-label="Your name"><option value="">Choose your name</option></select></div><div id="mine"></div></section>
 <section id="v-leaderboard" hidden><div class="tools"><input id="q" type="search" placeholder="Find an entrant or player" aria-label="Find an entrant or player"><span id="date"></span></div>
+<div id="which" class="seg" role="group" aria-label="Show"><button data-b="in">In play</button><button data-b="bust">Bust</button></div>
 <ol id="board"><li>Loading the board…</li></ol></section>
-<section id="v-goals-by-player" hidden><h3>Goals by player</h3><div id="sort" role="group" aria-label="Sort players by"><button data-s="goals">Most goals</button><button data-s="picked">Most selected</button><button data-s="name">A to Z</button></div><ul id="players"></ul></section></main>
+<section id="v-goals-by-player" hidden><h3>Goals by player</h3><div id="sort" class="seg" role="group" aria-label="Sort players by"><button data-s="goals">Most goals</button><button data-s="picked">Most selected</button><button data-s="name">A to Z</button></div><ul id="players"></ul></section></main>
 <footer><details id="app"><summary>Get this as an app on your phone</summary><p><b>iPhone:</b> open this page in Safari, tap the Share button, then Add to Home Screen. If you can’t see Share, tap the three dots first.</p><p><b>Android:</b> open this page in Chrome, tap the three dots at the top right, then Add to Home screen or Install app.</p></details><p>The upright line on each bar marks 21. League goals only, and own goals don’t count.</p><p>“Can’t land on 21” means the players who haven’t scored yet would take the total past 21.</p></footer>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
@@ -124,12 +127,16 @@ function mine(){const e=D.entries.find(e=>e.name===me);$('pick').hidden=!!e;$('m
 <table>${e.players.map(p=>{const o=picks(p.name)-1;return `<tr><td>${esc(p.name)}<small>${o?`Also picked by ${o} ${o===1?'other':'others'}`:'Only you picked them'}</small></td><td>${p.goals?+p.goals:'0'}</td></tr>`}).join('')}</table><button id="swap">Not you? Change name</button>`;
   $('swap').onclick=()=>{me=null;store.set(null);$('me').value='';mine();$('me').focus()};}
 $('me').addEventListener('change',ev=>{if(!ev.target.value)return;me=ev.target.value;store.set(me);mine()});
-const tag=e=>({won:e.reached&&'On 21 since '+day(e.reached),in:`${21-e.total} to go`+(e.blanks?'':', all four have scored'),stuck:'Can’t land on 21',bust:'Bust'})[e.status];
+const tag=e=>({won:e.reached&&'On 21 since '+day(e.reached),in:`${21-e.total} to go`+(e.blanks?'':', all four have scored'),stuck:'Can’t land on 21',bust:`Bust, ${e.total-21} over`})[e.status];
+let board='in';
+$('which').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b&&D){board=b.dataset.b;draw()}});
 function draw(){
-  const q=fold($('q').value.trim()),rows=D.entries.filter(e=>fold([e.name,...e.players.map(p=>p.name)].join(' ')).includes(q));
-  $('board').innerHTML=rows.map(e=>{return `<li class="e ${esc(e.status)}"><span class="rank">${+e.rank}</span><h2>${esc(e.name)}<span class="tag">${esc(tag(e))}</span></h2><span class="total" aria-label="${+e.total} goals">${+e.total}</span>
+  const nb=D.entries.filter(e=>e.status==='bust').length;
+  document.querySelectorAll('#which button').forEach(b=>{const x=b.dataset.b==='bust';b.textContent=x?`Bust (${nb})`:`In play (${D.entries.length-nb})`;b.setAttribute('aria-pressed',b.dataset.b===board)});
+  const q=fold($('q').value.trim()),rows=D.entries.filter(e=>(e.status==='bust')===(board==='bust')&&fold([e.name,...e.players.map(p=>p.name)].join(' ')).includes(q));
+  $('board').innerHTML=rows.map(e=>{return `<li class="e ${esc(e.status)}"><span class="rank">${e.status==='bust'?'':+e.rank}</span><h2>${esc(e.name)}<span class="tag">${esc(tag(e))}</span></h2><span class="total" aria-label="${+e.total} goals">${+e.total}</span>
 <div class="body">${bar(e)}
-<div class="ps">${e.players.map(p=>p.goals?`<span>${esc(p.name)} <b>${+p.goals}</b></span>`:`<span class="no">${esc(p.name)} yet to score</span>`).join('')}</div></div></li>`}).join('')||'<li>No entrant or player matches that.</li>';
+<div class="ps">${e.players.map(p=>p.goals?`<span>${esc(p.name)} <b>${+p.goals}</b></span>`:`<span class="no">${esc(p.name)} yet to score</span>`).join('')}</div></div></li>`}).join('')||`<li>${q?'Nobody in this list matches that.':'Nobody is bust yet.'}</li>`;
 }
 const az=(a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'});
 const sorts={goals:(a,b)=>b.goals-a.goals||b.picked-a.picked||az(a,b),picked:(a,b)=>b.picked-a.picked||b.goals-a.goals||az(a,b),name:az};
@@ -141,6 +148,7 @@ $('q').addEventListener('input',()=>D&&draw());
 fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{D=d;
   const n=s=>D.entries.filter(e=>e.status===s).length;
   $('counts').innerHTML=[['won','on 21'],['in','still in'],['stuck','can’t land on 21'],['bust','bust']].filter(([s])=>s!=='stuck'||n(s)).map(([s,l])=>`<li><b>${n(s)}</b>${l}</li>`).join('');
+  const gw=(D.gameweeks||[]).filter(g=>new Date(g.starts)<=new Date()).pop();$('gw').textContent=gw?'Gameweek '+gw.number:'';
   $('date').textContent='Updated '+day(D.updated)+', '+D.updated.slice(11);draw();
   $('me').insertAdjacentHTML('beforeend',D.entries.map(e=>e.name).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join(''));mine();
   players();

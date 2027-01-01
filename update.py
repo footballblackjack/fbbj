@@ -47,7 +47,12 @@ def last_goal_date(element_ids):
                for h in fetch(f"element-summary/{i}/")["history"] if h["goals_scored"])
 
 
-def build(game, elements, when):
+def gameweek_starts(events):
+    """When each gameweek starts, so the page can work out the current one at any time of day."""
+    return [{"number": e["id"], "starts": e["deadline_time"]} for e in events if e["deadline_time"]]
+
+
+def build(game, elements, events, when):
     if len(elements) < 400:
         raise SystemExit(f"Only {len(elements)} players in the source; refusing to update")
     by_code = {p["code"]: p for p in elements}
@@ -72,7 +77,7 @@ def build(game, elements, when):
     picks = [p for e in game["entries"] for p in e["picks"]]
     players = [{"name": n, "goals": g, "picked": picks.count(n)} for n, g in goals.items()]
     players.sort(key=lambda p: (-p["goals"], -p["picked"], p["name"]))
-    return {"updated": when, "entries": rank(entries), "players": players}
+    return {"updated": when, "gameweeks": gameweek_starts(events), "entries": rank(entries), "players": players}
 
 
 if __name__ == "__main__":
@@ -80,7 +85,8 @@ if __name__ == "__main__":
     old = json.loads(dest.read_text()) if dest.exists() else {}
     game = json.loads((HERE / "entries.json").read_text())
     when = datetime.datetime.now(ZoneInfo("Europe/London")).strftime("%Y-%m-%dT%H:%M")
-    data = build(game, fetch("bootstrap-static/")["elements"], when)
+    source = fetch("bootstrap-static/")
+    data = build(game, source["elements"], source["events"], when)
     dest.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     was = {p["name"]: p["goals"] for p in old.get("players", [])}
     stat = {e["name"]: e["status"] for e in old.get("entries", [])}
