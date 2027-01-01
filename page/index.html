@@ -11,12 +11,11 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
 header,main,footer{padding-inline:max(16px,calc(50vw - 520px))}
-header{position:relative;background:var(--top);color:#fff;padding-block:28px 24px}
+header{background:var(--top);color:#fff;padding-block:28px 24px}
 h1{font:800 clamp(44px,9vw,64px)/1 "Barlow Condensed",Impact,sans-serif;margin:0 0 16px}
 h1 svg{display:block;width:min(100%,380px);height:auto}
 header p{margin:0;max-width:60ch}
-#gw{position:absolute;top:12px;right:max(16px,calc(50vw - 520px));font-size:14px;font-weight:600;color:var(--sky)}
-@media(max-width:600px){header{padding-top:40px}}
+header #gw{margin:14px 0 0;font-weight:600}
 .counts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:20px 0 0;padding:0;list-style:none}
 .counts b{font:800 34px/1 "Barlow Condensed",sans-serif;color:var(--sky);margin-right:6px}
 .tools{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:20px 8px}
@@ -97,7 +96,7 @@ footer{color:var(--soft);padding-block:24px 40px;border-top:1px solid var(--line
 <g clip-path="url(#clip-5)">
 <path fill-rule="nonzero" fill="#fff" fill-opacity="1" d="M 406.191406 111.164062 L 387.375 87.84375 L 387.230469 87.84375 L 387.230469 111.164062 L 375.214844 111.164062 L 375.214844 60.515625 L 387.230469 60.515625 L 387.230469 81.121094 L 387.445312 81.121094 L 405.546875 60.515625 L 420.855469 60.515625 L 399.035156 83.839844 L 422.144531 111.164062 L 406.191406 111.164062 "/>
 </g>
-</svg></h1><p>Four Premier League players. Finish the season on exactly 21, with every one of them scoring. Go over and you’re bust.</p><ul class="counts" id="counts"></ul><span id="gw"></span></header>
+</svg></h1><p>Four Premier League players. Finish the season on exactly 21, with every one of them scoring. Go over and you’re bust.</p><ul class="counts" id="counts"></ul><p id="gw"></p></header>
 <nav><a href="#my-team">My team</a><a href="#leaderboard">Leaderboard</a><a href="#goals-by-player">Goals by player</a></nav>
 <main><section id="v-my-team"><div id="pick"><h3>Find your team</h3><p>Choose your name and this device will remember it.</p><select id="me" aria-label="Your name"><option value="">Choose your name</option></select></div><div id="mine"></div></section>
 <section id="v-leaderboard" hidden><div class="tools"><input id="q" type="search" placeholder="Find an entrant or player" aria-label="Find an entrant or player"><span id="date"></span></div>
