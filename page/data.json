@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:31",
+ "updated": "2027-01-01T23:50",
  "gameweeks": [
   {
    "number": 1,
@@ -207,6 +207,31 @@
    "rank": 2
   },
   {
+   "name": "Ben S",
+   "players": [
+    {
+     "name": "Bruno G",
+     "goals": 3
+    },
+    {
+     "name": "Calafiori",
+     "goals": 1
+    },
+    {
+     "name": "Calvert-Lewin",
+     "goals": 11
+    },
+    {
+     "name": "Shaw",
+     "goals": 1
+    }
+   ],
+   "total": 16,
+   "blanks": 0,
+   "status": "in",
+   "rank": 3
+  },
+  {
    "name": "Oli M",
    "players": [
     {
@@ -232,31 +257,6 @@
    "rank": 3
   },
   {
-   "name": "Ben S",
-   "players": [
-    {
-     "name": "Bruno G",
-     "goals": 3
-    },
-    {
-     "name": "Calafiori",
-     "goals": 1
-    },
-    {
-     "name": "Calvert-Lewin",
-     "goals": 10
-    },
-    {
-     "name": "Shaw",
-     "goals": 1
-    }
-   ],
-   "total": 15,
-   "blanks": 0,
-   "status": "in",
-   "rank": 4
-  },
-  {
    "name": "Chris Bate",
    "players": [
     {
@@ -279,7 +279,7 @@
    "total": 15,
    "blanks": 0,
    "status": "in",
-   "rank": 4
+   "rank": 5
   },
   {
    "name": "Phil B",
@@ -304,7 +304,7 @@
    "total": 15,
    "blanks": 2,
    "status": "in",
-   "rank": 4
+   "rank": 5
   },
   {
    "name": "Will Page",
@@ -329,7 +329,7 @@
    "total": 15,
    "blanks": 0,
    "status": "in",
-   "rank": 4
+   "rank": 5
   },
   {
    "name": "Daisy M",
@@ -1207,6 +1207,31 @@
    "rank": 40
   },
   {
+   "name": "Harry C",
+   "players": [
+    {
+     "name": "Buendia",
+     "goals": 1
+    },
+    {
+     "name": "Dewsbury-Hall",
+     "goals": 4
+    },
+    {
+     "name": "Okafor",
+     "goals": 5
+    },
+    {
+     "name": "Van Dijk",
+     "goals": 0
+    }
+   ],
+   "total": 10,
+   "blanks": 1,
+   "status": "in",
+   "rank": 40
+  },
+  {
    "name": "Kyle P",
    "players": [
     {
@@ -1354,7 +1379,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Ben Collins",
@@ -1379,7 +1404,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Billy L",
@@ -1404,7 +1429,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Coyle",
@@ -1429,7 +1454,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Craig L",
@@ -1454,7 +1479,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Dan D",
@@ -1479,32 +1504,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 48
-  },
-  {
-   "name": "Harry C",
-   "players": [
-    {
-     "name": "Buendia",
-     "goals": 1
-    },
-    {
-     "name": "Dewsbury-Hall",
-     "goals": 4
-    },
-    {
-     "name": "Okafor",
-     "goals": 4
-    },
-    {
-     "name": "Van Dijk",
-     "goals": 0
-    }
-   ],
-   "total": 9,
-   "blanks": 1,
-   "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Jack H",
@@ -1529,7 +1529,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Kyle E",
@@ -1554,7 +1554,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Mark Doyle",
@@ -1579,7 +1579,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Matt W",
@@ -1604,7 +1604,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Michael L",
@@ -1629,7 +1629,7 @@
    "total": 9,
    "blanks": 0,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Steve F",
@@ -1654,7 +1654,7 @@
    "total": 9,
    "blanks": 2,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Towse",
@@ -1679,7 +1679,7 @@
    "total": 9,
    "blanks": 1,
    "status": "in",
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "Aaron J",
@@ -3844,14 +3844,14 @@
     },
     {
      "name": "Okafor",
-     "goals": 4
+     "goals": 5
     },
     {
      "name": "Wirtz",
      "goals": 4
     }
    ],
-   "total": 24,
+   "total": 25,
    "blanks": 0,
    "status": "bust",
    "rank": 148
@@ -3859,14 +3859,14 @@
  ],
  "players": [
   {
+   "name": "Calvert-Lewin",
+   "goals": 11,
+   "picked": 1
+  },
+  {
    "name": "Barnes",
    "goals": 10,
    "picked": 6
-  },
-  {
-   "name": "Calvert-Lewin",
-   "goals": 10,
-   "picked": 1
   },
   {
    "name": "Joao Pedro",
@@ -3944,6 +3944,11 @@
    "picked": 3
   },
   {
+   "name": "Okafor",
+   "goals": 5,
+   "picked": 2
+  },
+  {
    "name": "Lewis-Potter",
    "goals": 5,
    "picked": 1
@@ -3970,11 +3975,6 @@
   },
   {
    "name": "Gibbs-White",
-   "goals": 4,
-   "picked": 2
-  },
-  {
-   "name": "Okafor",
    "goals": 4,
    "picked": 2
   },
